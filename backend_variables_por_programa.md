@@ -7,28 +7,28 @@ lang: en
 
 ----
 
-[backend/acciones.php](app/simple/frontend_autenticacion)
+[backend/acciones.php](frontend_autenticacion)
 
-[backend/agendas.php](app/simple/backend_agendas)
+[backend/agendas.php](backend_agendas)
 
-[backend/api.php](app/simple/backend_api)
+[backend/api.php](backend_api)
 
-[backend/auditoria.php](app/simple/backend_auditoria)
+[backend/auditoria.php](backend_auditoria)
 
-[backend/autenticacion.php](app/simple/backend_autenticacion)
+[backend/autenticacion.php](backend_autenticacion)
 
-[backend/configuracion.php](app/simple/backend_configuracion)
+[backend/configuracion.php](backend_configuracion)
 
-[backend/cuentas.php](app/simple/backend_cuentas)
+[backend/cuentas.php](backend_cuentas)
 
-[backend/documentos.php](app/simple/backend_documentos)
+[backend/documentos.php](backend_documentos)
 
-[backend/formularios.php](app/simple/backend_formularios)
+[backend/formularios.php](backend_formularios)
 
-[backend/gestion.php](app/simple/backend_gestion)
+[backend/gestion.php](backend_gestion)
 
-[backend/procesos.php](app/simple/backend_procesos)
+[backend/procesos.php](backend_procesos)
 
-[backend/reportes.php](app/simple/backend_reportes)
+[backend/reportes.php](backend_reportes)
 
-[backend/seguimiento.php](app/simple/backend_seguimiento)
+[backend/seguimiento.php](backend_seguimiento)

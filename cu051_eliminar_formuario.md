@@ -12,13 +12,13 @@ lang: en
 
 **Pre-condición** 
 
-*  El actor debe estar autenticado ([CU015](app/simple/cu015_autenticar_usuario_backend))
+*  El actor debe estar autenticado ([CU015](cu015_autenticar_usuario_backend))
 
 *  El actor debe tener el(los) rol(es) "modelamiento" y/o "super"
 
-*  Debe existir al menos un formulario creado para el proceso ([CU049](app/simple/cu049_crear_formulario))
+*  Debe existir al menos un formulario creado para el proceso ([CU049](cu049_crear_formulario))
 
-*  Se debe ejecutar el caso Obtener Formularios ([CU048](app/simple/cu048_obtener_formularios))
+*  Se debe ejecutar el caso Obtener Formularios ([CU048](cu048_obtener_formularios))
 
 **Reglas de Negocio**
 

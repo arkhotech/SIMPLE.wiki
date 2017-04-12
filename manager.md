@@ -8,6 +8,6 @@ lang: en
 
 ----
 
-[Casos de Uso](app/simple/manager_casos_de_uso)
+[Casos de Uso](manager_casos_de_uso)
 
-[Variables por Programa](app/simple/manager_variables_por_programa)
+[Variables por Programa](manager_variables_por_programa)

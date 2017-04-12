@@ -7,12 +7,12 @@ lang: en
 
 ----
 
-[manager/autenticacion.php](app/simple/manager_autenticacion)
+[manager/autenticacion.php](manager_autenticacion)
 
-[manager/cuentas.php](app/simple/manager_cuentas)
+[manager/cuentas.php](manager_cuentas)
 
-[manager/usuarios.php](app/simple/manager_usuarios)
+[manager/usuarios.php](manager_usuarios)
 
-[manager/diaferiado.php](app/simple/manager_diaferiado)
+[manager/diaferiado.php](manager_diaferiado)
 
-[manager/estadisticas.php](app/simple/manager_estadisticas)
+[manager/estadisticas.php](manager_estadisticas)

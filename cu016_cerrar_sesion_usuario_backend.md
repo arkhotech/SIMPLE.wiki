@@ -12,7 +12,7 @@ lang: en
 
 **Pre-condición** 
 
-*  El usuario debe estar autenticado ([CU015](app/simple/cu015_autenticar_usuario_backend))
+*  El usuario debe estar autenticado ([CU015](cu015_autenticar_usuario_backend))
 
 **Reglas de Negocio**
 

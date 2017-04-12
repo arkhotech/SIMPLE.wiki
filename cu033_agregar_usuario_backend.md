@@ -12,11 +12,11 @@ lang: en
 
 **Pre-condición** 
 
-*  El actor debe estar autenticado ([CU015](app/simple/cu015_autenticar_usuario_backend))
+*  El actor debe estar autenticado ([CU015](cu015_autenticar_usuario_backend))
 
 *  El actor debe tener el rol "super"
 
-*  Se debe ejecutar el caso de uso Obtener Usuarios BackEnd ([CU032](app/simple/cu032_obtener_usuarios_backend))
+*  Se debe ejecutar el caso de uso Obtener Usuarios BackEnd ([CU032](cu032_obtener_usuarios_backend))
 
 **Reglas de Negocio**
 

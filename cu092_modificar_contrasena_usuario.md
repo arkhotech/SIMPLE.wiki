@@ -14,7 +14,7 @@ lang: en
 
 **Pre-condición** 
 
-*  El actor debe estar autenticado a través del formulario de SIMPLE ([CU088](app/simple/cu088_autenticar_usuario_simple))
+*  El actor debe estar autenticado a través del formulario de SIMPLE ([CU088](cu088_autenticar_usuario_simple))
 
 **Reglas de Negocio**
 

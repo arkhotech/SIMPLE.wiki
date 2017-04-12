@@ -16,7 +16,7 @@ lang: en
 
 *  El actor debe estar autenticado
 
-*  Se debe haber ejecutado el caso de uso Obtener Trámites Iniciados ([CU095](app/simple/cu096_obtener_tramites_iniciados))
+*  Se debe haber ejecutado el caso de uso Obtener Trámites Iniciados ([CU095](cu096_obtener_tramites_iniciados))
 
 **Reglas de Negocio**
 

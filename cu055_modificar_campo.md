@@ -12,11 +12,11 @@ lang: en
 
 **Pre-condición** 
 
-*  El actor debe estar autenticado ([CU015](app/simple/cu015_autenticar_usuario_backend))
+*  El actor debe estar autenticado ([CU015](cu015_autenticar_usuario_backend))
 
 *  El actor debe tener el(los) rol(es) "modelamiento" y/o "super"
 
-*  Se debe ejecutar el caso de uso Modificar Formulario ([CU050](app/simple/cu050_modificar_formulario))
+*  Se debe ejecutar el caso de uso Modificar Formulario ([CU050](cu050_modificar_formulario))
 
 **Reglas de Negocio**
 

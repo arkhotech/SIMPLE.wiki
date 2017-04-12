@@ -12,11 +12,11 @@ lang: en
 
 **Pre-condición** 
 
-*  El actor debe estar autenticado ([CU015](app/simple/cu015_autenticar_usuario_backend))
+*  El actor debe estar autenticado ([CU015](cu015_autenticar_usuario_backend))
 
 *  El actor debe tener el(los) rol(es) "reportes", y/o "super"
 
-*  Se debe ejecutar el caso de uso Obtener Reportes de Gestión ([CU075](app/simple/cu076_obtener_reportes_gestion))
+*  Se debe ejecutar el caso de uso Obtener Reportes de Gestión ([CU075](cu076_obtener_reportes_gestion))
 
 **Reglas de Negocio**
 

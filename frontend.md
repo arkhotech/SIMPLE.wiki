@@ -8,6 +8,6 @@ lang: en
 
 ----
 
-[Casos de Uso](app/simple/frontend_casos_de_uso)
+[Casos de Uso](frontend_casos_de_uso)
 
-[Variables por Programa](app/simple/frontend_variables_por_programa)
+[Variables por Programa](frontend_variables_por_programa)

@@ -12,11 +12,11 @@ lang: en
 
 **Pre-condición** 
 
-*  El actor debe estar autenticado ([CU015](app/simple/cu015_autenticar_usuario_backend))
+*  El actor debe estar autenticado ([CU015](cu015_autenticar_usuario_backend))
 
 *  El actor debe tener el(los) rol(es) "modelamiento" y/o "super"
 
-*  Debe existir al menos una tarea creada para el proceso ([CU042](app/simple/cu042_crear_tarea))
+*  Debe existir al menos una tarea creada para el proceso ([CU042](cu042_crear_tarea))
 
 **Reglas de Negocio**
 

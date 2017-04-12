@@ -12,13 +12,13 @@ lang: en
 
 **Pre-condición** 
 
-*  El actor debe estar autenticado ([CU015](app/simple/cu015_autenticar_usuario_backend))
+*  El actor debe estar autenticado ([CU015](cu015_autenticar_usuario_backend))
 
 *  El actor debe tener el(los) rol(es) "modelamiento" y/o "super"
 
-*  Debe existir al menos un proceso ([CU037](app/simple/cu037_crear_proceso))
+*  Debe existir al menos un proceso ([CU037](cu037_crear_proceso))
 
-*  Se debe ejecutar el caso de uso Obtener Procesos ([CU036](app/simple/cu036_obtener_procesos))
+*  Se debe ejecutar el caso de uso Obtener Procesos ([CU036](cu036_obtener_procesos))
 
 **Reglas de Negocio**
 

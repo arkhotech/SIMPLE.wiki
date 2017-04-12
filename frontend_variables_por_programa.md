@@ -7,8 +7,8 @@ lang: en
 
 ----
 
-[frontend/autenticacion.php](app/simple/frontend_autenticacion)
+[frontend/autenticacion.php](frontend_autenticacion)
 
-[frontend/tramites.php](app/simple/frontend_tramites)
+[frontend/tramites.php](frontend_tramites)
 
-[frontend/etapas.php](app/simple/frontend_etapas)
+[frontend/etapas.php](frontend_etapas)

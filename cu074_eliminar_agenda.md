@@ -12,13 +12,13 @@ lang: en
 
 **Pre-condición** 
 
-*  El actor debe estar autenticado ([CU015](app/simple/cu015_autenticar_usuario_backend))
+*  El actor debe estar autenticado ([CU015](cu015_autenticar_usuario_backend))
 
 *  El actor debe tener el(los) rol(es) "agenda" y/o "super"
 
-*  Debe existir al menos una agenda creada para la cuenta ([CU071](app/simple/cu072_crear_agenda))
+*  Debe existir al menos una agenda creada para la cuenta ([CU071](cu072_crear_agenda))
 
-*  Se debe ejecutar el caso de uso Obtener Agendas ([CU069](app/simple/cu070_obtener_agendas))
+*  Se debe ejecutar el caso de uso Obtener Agendas ([CU069](cu070_obtener_agendas))
 
 **Reglas de Negocio**
 

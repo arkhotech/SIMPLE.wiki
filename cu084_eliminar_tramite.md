@@ -12,11 +12,11 @@ lang: en
 
 **Pre-condición** 
 
-*  El actor debe estar autenticado ([CU015](app/simple/cu015_autenticar_usuario_backend))
+*  El actor debe estar autenticado ([CU015](cu015_autenticar_usuario_backend))
 
 *  El actor debe tener el rol "super"
 
-*  Se debe ejecutar el caso de uso Realizar Seguimiento ([CU082](app/simple/cu083_ver_seguimiento))
+*  Se debe ejecutar el caso de uso Realizar Seguimiento ([CU082](cu083_ver_seguimiento))
 
 **Reglas de Negocio**
 
