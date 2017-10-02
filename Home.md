@@ -3,6 +3,16 @@
 [ir al inicio](Home)
 ---
 
-[Casos de Uso](backend_casos_de_uso)
+    Documentación SIMPLE
 
-[Variables por Programa](backend_variables_por_programa)
+*  [BACKEND](backend)
+
+*  [FRONTEND](frontend)
+
+*  [MANAGER](manager)
+
+*  [Diagrama Entidad-Relación](erd)
+
+*  [Modelo de Datos](modelo_de_datos)
+
+
