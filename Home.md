@@ -11,7 +11,7 @@
 
 *  [MANAGER](manager)
 
-*  [ERD](erd)
+*  [Diagrama Entidad-Relación](erd)
 
 *  [Modelo de Datos](modelo_de_datos)
 
