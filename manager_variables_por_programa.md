@@ -1,6 +1,6 @@
 ---
-layout: liquibase
-lang: en
+# Unidad de Gobierno Digital
+[ir al inicio](Home)
 ---
 ----
 ## Variables por Programa Sistema SIMPLE - Manager

@@ -1,6 +1,6 @@
 ---
-layout: liquibase
-lang: en
+# Unidad de Gobierno Digital
+[ir al inicio](Home)
 ---
     CASO DE USO CU001 - AUTENTICAR USUARIO MANAGER
 

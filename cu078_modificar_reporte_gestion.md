@@ -1,6 +1,6 @@
 ---
-layout: liquibase
-lang: en
+# Unidad de Gobierno Digital
+[ir al inicio](Home)
 ---
     CASO DE USO CU078 - MODIFICAR REPORTE DE GESTION
 
