@@ -3,6 +3,14 @@
 [ir al inicio](Home)
 ---
 
-[Casos de Uso](backend_casos_de_uso)
+*[BACKEND](backend)
 
-[Variables por Programa](backend_variables_por_programa)
+*[FRONTEND](frontend)
+
+*[MANAGER](manager)
+
+*[ERD](erd)
+
+*[Modelo de Datos](modelo_de_datos)
+
+
