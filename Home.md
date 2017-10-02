@@ -3,14 +3,16 @@
 [ir al inicio](Home)
 ---
 
-*[BACKEND](backend)
+    Documentación SIMPLE
 
-*[FRONTEND](frontend)
+*  [BACKEND](backend)
 
-*[MANAGER](manager)
+*  [FRONTEND](frontend)
 
-*[ERD](erd)
+*  [MANAGER](manager)
 
-*[Modelo de Datos](modelo_de_datos)
+*  [ERD](erd)
+
+*  [Modelo de Datos](modelo_de_datos)
 
 
