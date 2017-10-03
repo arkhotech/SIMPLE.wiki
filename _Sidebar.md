@@ -1,5 +1,5 @@
 ## Documentación
-[ir al inicio](Home)
+[Inicio](Home)
 ====================
 
 * [MANAGER](manager)
