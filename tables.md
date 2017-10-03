@@ -1,7 +1,7 @@
 
 # Accion
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -11,7 +11,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -29,7 +29,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -101,13 +101,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -117,12 +117,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -136,7 +136,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -147,7 +147,7 @@
 
 # acontecimiento 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -157,7 +157,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -175,7 +175,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -236,13 +236,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -252,12 +252,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -277,7 +277,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -288,7 +288,7 @@
 
 # auditoria_operaciones 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -298,7 +298,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -316,7 +316,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -421,13 +421,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -437,12 +437,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -456,7 +456,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -467,7 +467,7 @@
 
 # campo 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -477,7 +477,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -495,7 +495,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -710,13 +710,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -726,12 +726,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -751,7 +751,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -762,7 +762,7 @@
 
 # conexion 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -772,7 +772,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -790,7 +790,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -862,13 +862,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -878,12 +878,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -909,7 +909,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -920,7 +920,7 @@
 
 # config 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -930,7 +930,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -948,7 +948,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -1031,13 +1031,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -1047,7 +1047,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -1058,7 +1058,7 @@
 
 # config_general 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -1068,7 +1068,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -1086,7 +1086,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -1147,13 +1147,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -1163,7 +1163,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -1174,7 +1174,7 @@
 
 # cuenta 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -1184,7 +1184,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -1202,7 +1202,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -1318,13 +1318,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -1334,12 +1334,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -1353,7 +1353,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -1364,7 +1364,7 @@
 
 # cuenta_has_config 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -1374,7 +1374,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -1392,7 +1392,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -1442,7 +1442,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -1453,7 +1453,7 @@
 
 # dato_seguimiento 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -1463,7 +1463,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -1481,7 +1481,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -1542,13 +1542,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -1558,12 +1558,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -1583,7 +1583,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -1594,7 +1594,7 @@
 
 # documento 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -1604,7 +1604,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -1622,7 +1622,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -1848,13 +1848,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -1864,12 +1864,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -1889,7 +1889,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -1900,7 +1900,7 @@
 
 # etapa 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -1910,7 +1910,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -1928,7 +1928,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -2055,13 +2055,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -2071,12 +2071,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -2108,7 +2108,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -2119,7 +2119,7 @@
 
 # evento 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -2129,7 +2129,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -2147,7 +2147,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -2241,13 +2241,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -2257,12 +2257,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -2294,7 +2294,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -2305,7 +2305,7 @@
 
 # evento_externo 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -2315,7 +2315,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -2333,7 +2333,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -2438,13 +2438,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -2454,12 +2454,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -2473,7 +2473,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -2484,7 +2484,7 @@
 
 # feriado 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -2494,7 +2494,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -2512,7 +2512,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -2551,13 +2551,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -2567,12 +2567,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -2586,7 +2586,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -2597,7 +2597,7 @@
 
 # file 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -2607,7 +2607,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -2625,7 +2625,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -2763,13 +2763,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -2779,12 +2779,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -2804,7 +2804,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -2815,7 +2815,7 @@
 
 # formulario 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -2825,7 +2825,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -2843,7 +2843,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -2893,13 +2893,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -2909,12 +2909,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -2928,7 +2928,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -2939,7 +2939,7 @@
 
 # grupo_usuarios 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -2949,7 +2949,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -2967,7 +2967,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -3017,13 +3017,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -3033,12 +3033,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -3058,7 +3058,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -3069,7 +3069,7 @@
 
 # grupo_usuarios_has_usuario 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -3079,7 +3079,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -3097,7 +3097,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -3136,13 +3136,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -3152,12 +3152,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -3177,7 +3177,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -3188,7 +3188,7 @@
 
 # hsm_configuracion 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -3198,7 +3198,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -3216,7 +3216,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -3266,13 +3266,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -3282,12 +3282,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -3307,7 +3307,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -3318,7 +3318,7 @@
 
 # migration_version 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -3328,7 +3328,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -3346,7 +3346,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -3374,7 +3374,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -3385,7 +3385,7 @@
 
 # paso 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -3395,7 +3395,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -3413,7 +3413,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -3496,13 +3496,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -3512,12 +3512,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -3537,7 +3537,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -3548,7 +3548,7 @@
 
 # proceso 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -3558,7 +3558,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -3576,7 +3576,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -3659,13 +3659,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -3675,12 +3675,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -3694,7 +3694,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -3705,7 +3705,7 @@
 
 # reporte 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -3715,7 +3715,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -3733,7 +3733,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -3794,13 +3794,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -3810,12 +3810,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -3829,7 +3829,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -3840,7 +3840,7 @@
 
 # tarea 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -3850,7 +3850,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -3868,7 +3868,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -4182,13 +4182,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -4198,12 +4198,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -4223,7 +4223,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -4234,7 +4234,7 @@
 
 # tarea_has_grupo_usuarios 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -4244,7 +4244,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -4262,7 +4262,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -4301,13 +4301,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -4317,12 +4317,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -4342,7 +4342,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -4353,7 +4353,7 @@
 
 # tramite 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -4363,7 +4363,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -4381,7 +4381,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -4475,13 +4475,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -4491,12 +4491,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -4510,7 +4510,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -4521,7 +4521,7 @@
 
 # usuario 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -4531,7 +4531,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -4549,7 +4549,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -4742,13 +4742,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -4758,12 +4758,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -4795,7 +4795,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -4806,7 +4806,7 @@
 
 # usuario_backend 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -4816,7 +4816,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -4834,7 +4834,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -4961,13 +4961,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -4977,12 +4977,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -4996,7 +4996,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -5007,7 +5007,7 @@
 
 # usuario_manager 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -5017,7 +5017,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -5035,7 +5035,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -5118,13 +5118,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -5134,7 +5134,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
@@ -5145,7 +5145,7 @@
 
 # widget 
 
-### General Info
+### Información General
 
 <table>
   <tr>
@@ -5155,7 +5155,7 @@
 </table>
 <br>
 
-### Entity Properties
+### Propiedades de la Entidad
 
 <table>
   <tr>
@@ -5173,7 +5173,7 @@
 </table>
 <br>
 
-### Attributes
+### Atributos
 
 <table>
   <tr>
@@ -5256,13 +5256,13 @@
 </table>
 <br>
 
-### Keys
+### Llaves
 
 <table>
   <tr>
     <td>Key Type</td>
     <td>Constraint Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
   </tr>
   <tr>
     <td>PK</td>
@@ -5272,12 +5272,12 @@
 </table>
 <br>
 
-### Indexes
+### Indices
 
 <table>
   <tr>
     <td>Index Name</td>
-    <td>Attributes</td>
+    <td>Atributos</td>
     <td>Unique</td>
     <td>Descending</td>
     <td>Clustered</td>
@@ -5291,7 +5291,7 @@
 </table>
 <br>
 
-### Comments
+### Comentarios
 
 <table>
   <tr>
