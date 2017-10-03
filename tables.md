@@ -7,7 +7,6 @@
     <td>accion</td>
   </tr>
 </table>
-<br>
 ## Entity Properties
 <table>
   <tr>
