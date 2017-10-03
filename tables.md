@@ -5,6 +5,7 @@
 
 
 |Caption|accion|
+|---|---|
 |Table Type|InnoDB|
 |Character Set|utf8|
 |Row Format|Default|
