@@ -1,9947 +1,4943 @@
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
 
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">accion</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre de la acción</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">tipo</td>
-
-<td class="tabdata">Varchar(32)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Tipo de acción: "enviar_correo", "webservice" o "variable"</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">extra</td>
-
-<td class="tabdata">Text</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Guarda los datos ingresados en el formulario, independiente del tipo de acción escogida</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">proceso_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del proceso al cual pertenece la acción</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_accion</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_trigger_proceso1</td>
-
-<td class="tabdata">proceso_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Almacena las acciones que puede realizar un Proceso en algun Evento</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div id="Table_{C4740C4E-0802-4AD6-BA80-BD3F7C895191}" class="item"><a name="Table_{C4740C4E-0802-4AD6-BA80-BD3F7C895191}"></a>
-
-<div class="caption1">
-
-acontecimiento
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">acontecimiento</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">latin1</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">estado</td>
-
-<td class="tabdata">Tinyint(1)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Si esta disponible el acontecimiento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">evento_externo_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del evento externo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">etapa_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la etapa a la que corresponde el acontecimiento</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_acontecimiento</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">ac_evento_externo_foreign_key</td>
-
-<td class="tabdata">evento_externo_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">ac_etapa_foreign_key</td>
-
-<td class="tabdata">etapa_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Evento que utiliza un servicio externo</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{FA698716-E4CF-4C24-8416-C366389938F6}" class="item"><a name="Table_{FA698716-E4CF-4C24-8416-C366389938F6}"></a>
-
-<div class="caption1">
-
-auditoria_operaciones
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">auditoria_operaciones</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">latin1</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fecha</td>
-
-<td class="tabdata">Datetime</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Fecha y hora exacta en que se realiza la acción</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">motivo</td>
-
-<td class="tabdata">Varchar(512)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Motivo de la modificación ingresada por el usuario</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">detalles</td>
-
-<td class="tabdata">Text</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Datos cambiados en la acción en formato JSON</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">operacion</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Acción realizada</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">usuario</td>
-
-<td class="tabdata">Varchar(390)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Datos el usuario que realiza la acción</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">proceso</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del proceso en donde se realiza la acción</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">cuenta_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la cuenta en donde se realiza la acción</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_auditoria_operaciones</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_cuenta</td>
-
-<td class="tabdata">cuenta_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Almacena las acciones auditadas en el sistema</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{66D08A2A-CBCB-43D7-B4DF-736DA334E8B8}" class="item"><a name="Table_{66D08A2A-CBCB-43D7-B4DF-736DA334E8B8}"></a>
-
-<div class="caption1">
-
-campo
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">campo</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del campo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">Varchar(32)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre del campo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">readonly</td>
-
-<td class="tabdata">Tinyint(1)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'0'</td>
-
-<td class="tabdata">Si es de solo lectura (solo lo tiene los que permiten ingresar datos)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">valor_default</td>
-
-<td class="tabdata">Text</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Valor por defecto que tendrá el campo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">posicion</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Posición con respecto al eje X, no existe posicion en el eje Y (solo un campo por posición)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">tipo</td>
-
-<td class="tabdata">Varchar(32)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Tipo de campo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">formulario_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del formulario al que pertenece el campo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">etiqueta</td>
-
-<td class="tabdata">Text</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Descripción o texto que mostrará el campo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">ayuda</td>
-
-<td class="tabdata">Text</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Texto que entrega mas información con respecto al campo, la información se despliega baja el campo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">validacion</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Reglas de validación del campo en un arreglo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">dependiente_tipo</td>
-
-<td class="tabdata">Enum(string', 'regex')</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'string'</td>
-
-<td class="tabdata">Si el valor del campo se comparara con un valor "string" o una expresión regular "regex"</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">dependiente_campo</td>
-
-<td class="tabdata">Varchar(64)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Si depende del valor de otro campo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">dependiente_valor</td>
-
-<td class="tabdata">Varchar(256)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Valor que debe tener el campo dependiente</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">datos</td>
-
-<td class="tabdata">Text</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Guarda los datos ingresados en el campo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">documento_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de un documento previamente diseñado en el proceso, el cual será descargado al hacer clic sobre el campo (solo lo utiliza el campo de tipo "Documento")</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">extra</td>
-
-<td class="tabdata">Text</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Guarda información adicional que se requiera guardar del campo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">dependiente_relacion</td>
-
-<td class="tabdata">Enum(==','!=')</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'=='</td>
-
-<td class="tabdata">Operador que comparará la dependencia, puede ser "=" o "!="</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">agenda_campo</td>
-
-<td class="tabdata">Bigint(20)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Identificador de la agenda</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_campo</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_campo_formulario1</td>
-
-<td class="tabdata">formulario_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_campo_documento1</td>
-
-<td class="tabdata">documento_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Contiene la informacíon de un campo de un formulario o documento</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{27CF8D51-E111-4D7D-ABD2-2B44926E2485}" class="item"><a name="Table_{27CF8D51-E111-4D7D-ABD2-2B44926E2485}"></a>
-
-<div class="caption1">
-
-conexion
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">conexion</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">tarea_id_origen</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la tarea origen</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">tarea_id_destino</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la tarea destino</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">tipo</td>
-
-<td class="tabdata">Enum(secuencial', 'evaluacion', 'paralelo', 'paralelo_evaluacion', 'union')</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Tipo de conexión: 'secuencial', 'evaluacion', 'paralelo', 'paralelo_evaluacion' y 'union'</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">regla</td>
-
-<td class="tabdata">Varchar(256)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Regla que se debe cumplir para que llegue a la tarea destino</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_conexion</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">tarea_origen_destino</td>
-
-<td class="tabdata">tarea_id_origen, tarea_id_destino</td>
-
-<td class="tabdata">YES</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_ruta_tarea</td>
-
-<td class="tabdata">tarea_id_origen</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_ruta_tarea1</td>
-
-<td class="tabdata">tarea_id_destino</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Une a dos tareas</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{12E9904B-35CF-4BA0-B16A-5DB66E2B8329}" class="item"><a name="Table_{12E9904B-35CF-4BA0-B16A-5DB66E2B8329}"></a>
-
-<div class="caption1">
-
-config
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">config</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">latin1</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">idpar</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador que indica el tipo de configuración</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">endpoint</td>
-
-<td class="tabdata">Varchar(50)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Texto que indica el tipo de configuración</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">Varchar(50)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre del parámetro</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre_visible</td>
-
-<td class="tabdata">Varchar(50)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Nombre de la configuración que se muestra al usuario</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">cuenta_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Identificador de la cuenta a la que pertenece la configuración</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_config</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Configuración de temas generales de la cuenta</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{B754445E-A9DE-40B0-8BA1-FFF493858F37}" class="item"><a name="Table_{B754445E-A9DE-40B0-8BA1-FFF493858F37}"></a>
-
-<div class="caption1">
-
-config_general
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">config_general</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">latin1</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">componente</td>
-
-<td class="tabdata">Varchar(45)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Componente que usará con configuración</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">cuenta</td>
-
-<td class="tabdata">Int(2)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Contador de la configuración</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">llave</td>
-
-<td class="tabdata">Varchar(80)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Clave del datos de configuración</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">valor</td>
-
-<td class="tabdata">Varchar(256)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Datos de configuración de la llave</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_config_general</td>
-
-<td class="tabdata" width="60%">componente, cuenta, llave</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Configuración de temas generales de SIMPLE</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{418D3153-CC70-41CC-9ACD-4BBA063A95E4}" class="item"><a name="Table_{418D3153-CC70-41CC-9ACD-4BBA063A95E4}"></a>
-
-<div class="caption1">
-
-cuenta
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">cuenta</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre de la cuenta, será subdominio de simple</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre_largo</td>
-
-<td class="tabdata">Varchar(256)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Título que se mostrará en el sitio que se mostrará al usuario frontend</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">mensaje</td>
-
-<td class="tabdata">Text</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Mensaje de bienvenida del sitio que se mostrará al usuario frontend</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">logo</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Logo de la cuenta</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">api_token</td>
-
-<td class="tabdata">Varchar(32)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Token de comunicación con ClaveUnica</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">descarga_masiva</td>
-
-<td class="tabdata">Tinyint(1)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'1'</td>
-
-<td class="tabdata">Indica si se puede descargar la cuenta o partes de ella</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">client_id</td>
-
-<td class="tabdata">Varchar(64)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Identificador de la cuenta en ClaveUnica</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">client_secret</td>
-
-<td class="tabdata">Varchar(64)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Identificador secreto de la cuenta en ClaveUnica</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_cuenta</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">YES</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Configuración de una cuenta (manager)</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{DFC884AC-49C2-4C26-9134-42ADC819C6F9}" class="item"><a name="Table_{DFC884AC-49C2-4C26-9134-42ADC819C6F9}"></a>
-
-<div class="caption1">
-
-cuenta_has_config
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">cuenta_has_config</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">latin1</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">idpar</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador que indica el tipo de configuración | 1=plantillas, 2=modelador</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">config_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del dato configurado</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">cuenta_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la cuenta a la que pertenece la configuración</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Contiene configuraciones genericas de una cuenta, como, la plantilla o el modelador que usa</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{147E1762-4CFF-4739-8BE4-71226C70363D}" class="item"><a name="Table_{147E1762-4CFF-4739-8BE4-71226C70363D}"></a>
-
-<div class="caption1">
-
-dato_seguimiento
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">dato_seguimiento</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre del seguimiento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">valor</td>
-
-<td class="tabdata">Mediumtext</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Datos a los que se le realiza seguimiento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">etapa_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la etapa a la que corresponde el seguimiento</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_dato_seguimiento</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre_etapa</td>
-
-<td class="tabdata">nombre, etapa_id</td>
-
-<td class="tabdata">YES</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_dato_seguimiento_etapa1</td>
-
-<td class="tabdata">etapa_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Datos de auditoria que contiene los cambios realizados a una Etapa</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{7E9AA4DF-332A-4D47-8410-3B351BCFBBE5}" class="item"><a name="Table_{7E9AA4DF-332A-4D47-8410-3B351BCFBBE5}"></a>
-
-<div class="caption1">
-
-documento
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">documento</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">tipo</td>
-
-<td class="tabdata">Enum(blanco', 'certificado')</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'blanco'</td>
-
-<td class="tabdata">Tipo de documento: blanco o certificado</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre del documento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">contenido</td>
-
-<td class="tabdata">Text</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Contenido del documento en formato HTML junto con expresiones SIMPLE</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">servicio</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Servicio que emite el documento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">servicio_url</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">URI de la pagina web del servicio</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">logo</td>
-
-<td class="tabdata">Varchar(256)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Logo del servicio (ubicación del archivo subido)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">timbre</td>
-
-<td class="tabdata">Varchar(256)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Timbre del servicio (ubicación del archivo subido)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">firmador_nombre</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre de la persona que firma el documento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">firmador_cargo</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Cargo de la persona que firma el documento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">firmador_servicio</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Servicio al que pertenece la persona que firma</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">firmador_imagen</td>
-
-<td class="tabdata">Varchar(256)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Imagen con al firma de la persona (ubicación del archivo subido)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">validez</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Cantidad de días de validez (Dejar en blanco para periodo ilimitado, 0 para no mostrar validez)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">hsm_configuracion_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la firma eletronica avanzada que se utilizará</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">proceso_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del proceso al que pertenece el documento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">subtitulo</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Subtítulo del certificado</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">titulo</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Título del certificado</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">validez_habiles</td>
-
-<td class="tabdata">Tinyint(1)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Indicar si los días de validez incluyen solo días hábiles</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">tamano</td>
-
-<td class="tabdata">Enum(letter', 'legal')</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'letter'</td>
-
-<td class="tabdata">Tamaño de la página: carta u oficio</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_documento</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_documento_proceso1</td>
-
-<td class="tabdata">proceso_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">hsm_configuracion_id</td>
-
-<td class="tabdata">hsm_configuracion_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Documento que se muestra al usuario</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{810FA583-F189-4604-8B1A-ED9EEC2D6736}" class="item"><a name="Table_{810FA583-F189-4604-8B1A-ED9EEC2D6736}"></a>
-
-<div class="caption1">
-
-etapa
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">etapa</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">tarea_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la tarea a la cual pertenece la etapa</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">usuario_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Usuario que realiza la etapa</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">pendiente</td>
-
-<td class="tabdata">Tinyint(1)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Indica si la etapa esta pendiente</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">etapa_ancestro_split_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">vencimiento_at</td>
-
-<td class="tabdata">Date</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Indica la fecha de vencimiento de la etapa</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">created_at</td>
-
-<td class="tabdata">Datetime</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Indica la fecha de creación de la etapa</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">updated_at</td>
-
-<td class="tabdata">Datetime</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Indica la fecha de la última modificación realizada a la etapa</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">ended_at</td>
-
-<td class="tabdata">Datetime</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Indica la fecha en que se finalizó la etapa</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">tramite_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del trámite al cual pertenece la etapa</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_etapa</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_etapa_tarea1</td>
-
-<td class="tabdata">tarea_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_etapa_usuario1</td>
-
-<td class="tabdata">usuario_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_etapa_tramite1</td>
-
-<td class="tabdata">tramite_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">etapa_ancestro_split_id</td>
-
-<td class="tabdata">etapa_ancestro_split_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Contiene las etapas de un trámite</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{E9749ADF-FD98-4B22-8A7A-53D39A806B46}" class="item"><a name="Table_{E9749ADF-FD98-4B22-8A7A-53D39A806B46}"></a>
-
-<div class="caption1">
-
-evento
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">evento</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">regla</td>
-
-<td class="tabdata">Varchar(512)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Condición que debe ocurrir para que se ejecute el evento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">instante</td>
-
-<td class="tabdata">Enum(antes', 'despues')</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Indica cuando se realiza la acción: 'antes' o 'despues' de hacer la tarea</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">tarea_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la tarea a la que pertenece el evento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">accion_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la acción que se ejecutará en el evento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">paso_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del paso en que ejecutará el evento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">evento_externo_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del evento externo, si es que existiera</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_evento</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_evento_tarea1</td>
-
-<td class="tabdata">tarea_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_evento_accion1</td>
-
-<td class="tabdata">accion_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">paso_id</td>
-
-<td class="tabdata">paso_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fke_evento_externo_foreign_key</td>
-
-<td class="tabdata">evento_externo_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Configuración de algun servicio que se desea ejecutar</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{EE04E8E3-1A9C-4660-911C-BBD27CB1C4C8}" class="item"><a name="Table_{EE04E8E3-1A9C-4660-911C-BBD27CB1C4C8}"></a>
-
-<div class="caption1">
-
-evento_externo
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">evento_externo</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">latin1</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre del evento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">metodo</td>
-
-<td class="tabdata">Enum(GET', 'POST', 'PUT')</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Método del servicio al que debe consultar</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">url</td>
-
-<td class="tabdata">Varchar(256)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">URI del servicio a la que debe consultar</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">mensaje</td>
-
-<td class="tabdata">Text</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Mensaje que enviará al servicio</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">regla</td>
-
-<td class="tabdata">Text</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Regla de negocio que debe ser verdad para que se pueda ejecutar el servicio</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">tarea_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la tarea que utiliza el servicio</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">opciones</td>
-
-<td class="tabdata">Text</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Propiedades que se enviarán al servicio</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_evento_externo</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">eetarea_foreign_key</td>
-
-<td class="tabdata">tarea_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Configuración de algun servicio externo que se desea ejecutar</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{87B96476-8C37-479E-A3CD-91529116E635}" class="item"><a name="Table_{87B96476-8C37-479E-A3CD-91529116E635}"></a>
-
-<div class="caption1">
-
-feriado
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">feriado</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fecha</td>
-
-<td class="tabdata">Date</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Fecha del dia que es feriado</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_feriado</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fecha_UNIQUE</td>
-
-<td class="tabdata">fecha</td>
-
-<td class="tabdata">YES</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Indica los dias que son feriados</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{135D68C3-54E5-4AA4-A997-4869B56E12F3}" class="item"><a name="Table_{135D68C3-54E5-4AA4-A997-4869B56E12F3}"></a>
-
-<div class="caption1">
-
-file
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">file</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">filename</td>
-
-<td class="tabdata">Varchar(255)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre del archivo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">tipo</td>
-
-<td class="tabdata">Enum(dato', 'documento')</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Tipo de archivo: 'dato' o 'documento'</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">llave</td>
-
-<td class="tabdata">Varchar(12)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Clave para ver el documento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">llave_copia</td>
-
-<td class="tabdata">Varchar(40)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Clave para obtener la copia del documento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">llave_firma</td>
-
-<td class="tabdata">Varchar(12)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Clave para poder firmar con token el documento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">validez</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Indica los dias de validez que tiene el archivo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">tramite_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del trámite al cual pertenece el archivo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">created_at</td>
-
-<td class="tabdata">Datetime</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Fecha de creación del archivo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">updated_at</td>
-
-<td class="tabdata">Datetime</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Fecha de la última actualización del archivo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">validez_habiles</td>
-
-<td class="tabdata">Tinyint(1)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Indica si los dias de validez del archivo incluye solo a dias habiles o no</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_file</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">filename_tipo</td>
-
-<td class="tabdata">filename, tipo</td>
-
-<td class="tabdata">YES</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_file_tramite1</td>
-
-<td class="tabdata">tramite_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Almacena los datos de todos los archivos que se suben a la cuenta</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{30BDD2D6-D60F-47D9-8C46-F97DEA020060}" class="item"><a name="Table_{30BDD2D6-D60F-47D9-8C46-F97DEA020060}"></a>
-
-<div class="caption1">
-
-formulario
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">formulario</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre del fomulario</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">proceso_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del proceso al cual pertenece</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_formulario</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_formulario_proceso1</td>
-
-<td class="tabdata">proceso_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Formulario web que se muestra al usuario para que ingrese datos</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{6162A783-00F3-4ED6-8203-E075A907ABEC}" class="item"><a name="Table_{6162A783-00F3-4ED6-8203-E075A907ABEC}"></a>
-
-<div class="caption1">
-
-grupo_usuarios
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">grupo_usuarios</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del grupo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre del grupo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">cuenta_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la cuenta</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_grupo_usuarios</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">grupo_usuarios_UNIQUE</td>
-
-<td class="tabdata">cuenta_id, nombre</td>
-
-<td class="tabdata">YES</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_grupo_usuarios_cuenta1</td>
-
-<td class="tabdata">cuenta_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Contiene a los grupos de usuarios</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{5CA85179-E60B-494F-9009-00125E9C13F6}" class="item"><a name="Table_{5CA85179-E60B-494F-9009-00125E9C13F6}"></a>
-
-<div class="caption1">
-
-grupo_usuarios_has_usuario
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">grupo_usuarios_has_usuario</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PFK</td>
-
-<td class="tabdata">grupo_usuarios_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del grupo de usuarios</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PFK</td>
-
-<td class="tabdata">usuario_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del usuario</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_grupo_usuarios_has_usuario</td>
-
-<td class="tabdata" width="60%">grupo_usuarios_id, usuario_id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_grupo_usuarios_has_usuario_usuario1</td>
-
-<td class="tabdata">usuario_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_grupo_usuarios_has_usuario_grupo_usuarios1</td>
-
-<td class="tabdata">grupo_usuarios_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Contiene a los usuarios que pertenecen a un grupo de usuario</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{467C84C3-B03D-4CFA-A44E-C1B686227753}" class="item"><a name="Table_{467C84C3-B03D-4CFA-A44E-C1B686227753}"></a>
-
-<div class="caption1">
-
-hsm_configuracion
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">hsm_configuracion</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre del la firma eletrónica avanzada HSM</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">cuenta_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la cuenta a la que pertenece la configuración de firma electrónica avanzada</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_hsm_configuracion</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre_UNIQUE</td>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">YES</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_hsm_configuracion_cuenta1</td>
-
-<td class="tabdata">cuenta_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Contiene las Firmas Electronicas Avanzadas de un documento</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{7DB68AED-0452-44FE-822A-8833435BD65B}" class="item"><a name="Table_{7DB68AED-0452-44FE-822A-8833435BD65B}"></a>
-
-<div class="caption1">
-
-migration_version
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">migration_version</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">version</td>
-
-<td class="tabdata">Int(11)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Etapa ancestro que provocó la separación del flujo. (Sirve para calcular cuando se puede hacer la union del flujo)</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Contiene las versiones de los fuentes de SIMPLE</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{A868E8BF-4584-4045-BD4E-B070FAB17518}" class="item"><a name="Table_{A868E8BF-4584-4045-BD4E-B070FAB17518}"></a>
-
-<div class="caption1">
-
-paso
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">paso</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">orden</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Orden en que se ejecutará el paso</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">modo</td>
-
-<td class="tabdata">Enum(edicion', 'visualizacion')</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Como se accederá al formulario: 'edicion' o 'visualizacion'</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">regla</td>
-
-<td class="tabdata">Varchar(512)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">La condicion que se debe cumplir para que se ejecute el paso</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">formulario_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de formulario que se utilizará</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">tarea_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la tarea a la que pertence el paso</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_paso</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_paso_formulario1</td>
-
-<td class="tabdata">formulario_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_paso_tarea1</td>
-
-<td class="tabdata">tarea_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Contiene los pasos de una etapa</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{905A5134-FA87-4154-B7A7-247CDFD7367F}" class="item"><a name="Table_{905A5134-FA87-4154-B7A7-247CDFD7367F}"></a>
-
-<div class="caption1">
-
-proceso
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">proceso</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre del proceso</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">width</td>
-
-<td class="tabdata">Varchar(8)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'100%'</td>
-
-<td class="tabdata">Ancho del diagrama de proceso</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">height</td>
-
-<td class="tabdata">Varchar(8)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'800px'</td>
-
-<td class="tabdata">Alto del diagrama de proceso</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">cuenta_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la cuenta a la que pertenece el proceso</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">proc_cont</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Contador de trámites inicados por proceso</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_proceso</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_proceso_cuenta1</td>
-
-<td class="tabdata">cuenta_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Configuración de un proceso (backend) que tiene una cuenta</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{373B9F7B-9EAC-4797-9B21-68C5B1940342}" class="item"><a name="Table_{373B9F7B-9EAC-4797-9B21-68C5B1940342}"></a>
-
-<div class="caption1">
-
-reporte
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">reporte</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre del reporte</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">campos</td>
-
-<td class="tabdata">Text</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Campos del reporte almacenados en formato JSON</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">proceso_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del proceso al que pertenece el reporte</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_reporte</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_reporte_proceso1</td>
-
-<td class="tabdata">proceso_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Información para la gestión de cada sitio</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{C146F000-99BD-4DEF-9A73-15975D5F7A19}" class="item"><a name="Table_{C146F000-99BD-4DEF-9A73-15975D5F7A19}"></a>
-
-<div class="caption1">
-
-tarea
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">tarea</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">identificador</td>
-
-<td class="tabdata">Varchar(32)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificacion de la tarea en la hoja de trabajo</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">inicial</td>
-
-<td class="tabdata">Tinyint(1)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'0'</td>
-
-<td class="tabdata">Indica si es una tarea inicial o no</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre de la tarea</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">posx</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'0'</td>
-
-<td class="tabdata">Posición con respecto al eje X en la hoja de trabajo de la tarea</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">posy</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'0'</td>
-
-<td class="tabdata">Posición con respecto al eje Y en la hoja de trabajo de la tarea</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">asignacion</td>
-
-<td class="tabdata">Enum(ciclica', 'manual', 'autoservicio', 'usuario')</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'ciclica'</td>
-
-<td class="tabdata">Modo de asignación: 'ciclica','manual','autoservicio','usuario'</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">asignacion_usuario</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">ID de usuario al que se le va a asignar en caso que modo de asignacion sea 'usuario'</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">asignacion_notificar</td>
-
-<td class="tabdata">Tinyint(1)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'0'</td>
-
-<td class="tabdata">Indica si se le debe notificar via email al usuario que se le asigna esta tarea</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">proceso_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del proceso al que pertenece la tarea</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">almacenar_usuario</td>
-
-<td class="tabdata">Tinyint(1)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'0'</td>
-
-<td class="tabdata">Se almacena el usuario o no</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">almacenar_usuario_variable</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Nombre de la variable con que se debe almacenar</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">acceso_modo</td>
-
-<td class="tabdata">Enum(grupos_usuarios', 'publico', 'registrados', 'claveunica')</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'grupos_usuarios'</td>
-
-<td class="tabdata">Quienes pueden acceder: grupos_usuarios, publico o registrados</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">activacion</td>
-
-<td class="tabdata">Enum(si', 'no', 'entre_fechas')</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'si'</td>
-
-<td class="tabdata">Inidica cuando está activa la tarea: 'si','no','entre_fechas'</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">activacion_inicio</td>
-
-<td class="tabdata">Date</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Si es que la activacion es entre_fechas, esta seria la fecha de inicio</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">activacion_fin</td>
-
-<td class="tabdata">Date</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Si es que la activacion es entre_fechas, esta seria la fecha de fin</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">vencimiento</td>
-
-<td class="tabdata">Tinyint(1)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'0'</td>
-
-<td class="tabdata">Indica si tiene vencimiento o no</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">vencimiento_valor</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'5'</td>
-
-<td class="tabdata">Entero que indica el valor del vencimiento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">vencimiento_unidad</td>
-
-<td class="tabdata">Enum(D','W','M','Y')</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Texto que indica la unidad del vencimiento. Ej: days, weeks, months, etc.</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">vencimiento_habiles</td>
-
-<td class="tabdata">Tinyint(1)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'0'</td>
-
-<td class="tabdata">Si solo se deben considera dias habiles para el vencimiento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">vencimiento_notificar</td>
-
-<td class="tabdata">Tinyint(1)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'0'</td>
-
-<td class="tabdata">Indica si se debe notificar en caso de que se acerque la fecha de vencimiento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">vencimiento_notificar_email</td>
-
-<td class="tabdata">Varchar(255)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Indica desde cuantos dias de anticipacion se debe notificar la fecha de vencimiento</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">vencimiento_notificar_dias</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'1'</td>
-
-<td class="tabdata">Cual es el email donde se debe notificar</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">grupos_usuarios</td>
-
-<td class="tabdata">Text</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">En caso que el modo de acceso sea grupos_usuarios, aqui se listan separados por coma los grupos.</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">paso_confirmacion</td>
-
-<td class="tabdata">Tinyint(1)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'1'</td>
-
-<td class="tabdata">Boolean que indica si se debe incorporar una última pantalla de confirmación antes de avanzar la tarea</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">previsualizacion</td>
-
-<td class="tabdata">Text</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Texto de previsualizacion de la tarea al aparecer en las bandejas de entrada</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">externa</td>
-
-<td class="tabdata">Tinyint(1)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'0'</td>
-
-<td class="tabdata">Indica si la tarea es externa para que pueda ejecutar servicios</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_tarea</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">identificador_proceso</td>
-
-<td class="tabdata">identificador, proceso_id</td>
-
-<td class="tabdata">YES</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_tarea_proceso1</td>
-
-<td class="tabdata">proceso_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Tareas que tiene un proceso</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{2FE79DB7-2A95-48FD-A981-09A636A9C9B7}" class="item"><a name="Table_{2FE79DB7-2A95-48FD-A981-09A636A9C9B7}"></a>
-
-<div class="caption1">
-
-tarea_has_grupo_usuarios
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">tarea_has_grupo_usuarios</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PFK</td>
-
-<td class="tabdata">tarea_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la tarea que se asocia al grupo de usuarios</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PFK</td>
-
-<td class="tabdata">grupo_usuarios_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del grupo de usuarios</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_tarea_has_grupo_usuarios</td>
-
-<td class="tabdata" width="60%">tarea_id, grupo_usuarios_id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_tarea_has_grupo_usuarios_grupo_usuarios1</td>
-
-<td class="tabdata">grupo_usuarios_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_tarea_has_grupo_usuarios_tarea1</td>
-
-<td class="tabdata">tarea_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Une una tarea a un grupo de usuarios</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{7047C2BE-1284-440F-A609-633BC062B754}" class="item"><a name="Table_{7047C2BE-1284-440F-A609-633BC062B754}"></a>
-
-<div class="caption1">
-
-tramite
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">tramite</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">proceso_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador del proceso al que pertenece el trámite</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">pendiente</td>
-
-<td class="tabdata">Tinyint(1)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Indica si el trámite ya se realizó o no</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">created_at</td>
-
-<td class="tabdata">Datetime</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Fecha de Inicio del Trámite</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">updated_at</td>
-
-<td class="tabdata">Datetime</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Fecha de Modificación del Trámite</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">ended_at</td>
-
-<td class="tabdata">Datetime</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Fecha de Finalización del Trámite</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">tramite_proc_cont</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Dias vencidos de etapas actuales del Trámite</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_tramite</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_tramite_proceso1</td>
-
-<td class="tabdata">proceso_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Datos que relleno un usuario de un proceso</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{974131BA-8322-4E09-9E10-875FE84CB673}" class="item"><a name="Table_{974131BA-8322-4E09-9E10-875FE84CB673}"></a>
-
-<div class="caption1">
-
-usuario
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">usuario</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">usuario</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">username</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">password</td>
-
-<td class="tabdata">Varchar(256)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Contraseña del usuario (encriptada)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">rut</td>
-
-<td class="tabdata">Varchar(16)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">RUN de la persona</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombres</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Nombres</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">apellido_paterno</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Apellido paterno</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">apellido_materno</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Apellido materno</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">email</td>
-
-<td class="tabdata">Varchar(255)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Correo electrónico del usuario</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">registrado</td>
-
-<td class="tabdata">Tinyint(1)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'1'</td>
-
-<td class="tabdata">Indica si el usuario está registrado completamente</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">vacaciones</td>
-
-<td class="tabdata">Tinyint(1)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'0'</td>
-
-<td class="tabdata">Indica si el usuario está disponible o no</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">cuenta_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la cuenta a la que pertenece el usuario</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">salt</td>
-
-<td class="tabdata">Varchar(32)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Contiene 32 caracteres alfanuméricos generados aleatoriamente, para agregar mayor complejidad a la contraseña</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">open_id</td>
-
-<td class="tabdata">Tinyint(1)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">'0'</td>
-
-<td class="tabdata">Indica si la creacion del usuario se realizó a traves de ClaveUnica</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">reset_token</td>
-
-<td class="tabdata">Varchar(40)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Token que se envia al usuario cuando quiere reestablecer su contraseña, contiene 16 caracteres alfanuméricos aleatorios</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">created_at</td>
-
-<td class="tabdata">Datetime</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">fecha de creacion</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">updated_at</td>
-
-<td class="tabdata">Datetime</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">fecha de ultima modificacion</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_usuario</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">usuario_UNIQUE</td>
-
-<td class="tabdata">usuario, open_id</td>
-
-<td class="tabdata">YES</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_usuario_cuenta1</td>
-
-<td class="tabdata">cuenta_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">email_idx</td>
-
-<td class="tabdata">email, open_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">rut_idx</td>
-
-<td class="tabdata">rut</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Contiene los usuarios que tienen acceso al modulo FrontEnd</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{F92D4285-2445-4972-B3C7-C93E36ED8671}" class="item"><a name="Table_{F92D4285-2445-4972-B3C7-C93E36ED8671}"></a>
-
-<div class="caption1">
-
-usuario_backend
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">usuario_backend</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">email</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Correo electrónico del usuario, utilizado como usuario de autenticación</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">password</td>
-
-<td class="tabdata">Varchar(255)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Contraseña del usuario (encriptada)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre de usuario</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">apellidos</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Apellidos del usuario</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">rol</td>
-
-<td class="tabdata">Varchar(150)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Almacena los roles (nombre) separados por coma (,)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">salt</td>
-
-<td class="tabdata">Varchar(32)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Contiene 32 caracteres alfanuméricos generados aleatoriamente, que se agregan a la contraseña para agregar mayor complejidad a esta</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">reset_token</td>
-
-<td class="tabdata">Varchar(40)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Token que se envia al usuario cuando quiere reestablecer su contraseña, contiene 16 caracteres alfanuméricos aleatorios</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">cuenta_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la cuenta a la que pertenece el usuario</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">procesos</td>
-
-<td class="tabdata">Varchar(150)</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NULL</td>
-
-<td class="tabdata">Almacena los procesos (id) separados por coma (,) sobre lo</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_usuario_backend</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_usuario_backend_cuenta1</td>
-
-<td class="tabdata">cuenta_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Contiene los usuarios que tienen acceso al modulo BackEnd</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{C4EC5165-1462-4B0E-A607-3D60044409B7}" class="item"><a name="Table_{C4EC5165-1462-4B0E-A607-3D60044409B7}"></a>
-
-<div class="caption1">
-
-usuario_manager
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">usuario_manager</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">usuario</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre de usuario de autenticación</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">password</td>
-
-<td class="tabdata">Varchar(255)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Contraseña del usuario (encriptada)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre de usuario</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">apellidos</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Apellidos del usuario</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">salt</td>
-
-<td class="tabdata">Varchar(32)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Contiene 32 caracteres alfanuméricos generados aleatoriamente, para agregar mayor complejidad a la contraseña</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_usuario_manager</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Contiene los usuarios que tienen acceso al modulo Manager</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div id="Table_{3D7802C3-C1EB-4DF4-8600-9B5F42B5D783}" class="item"><a name="Table_{3D7802C3-C1EB-4DF4-8600-9B5F42B5D783}"></a>
-
-<div class="caption1">
-
-widget
-
-</div>
-
-<div class="caption2">
-
-General Info
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Caption</td>
-
-<td class="tabdata" width="80%">widget</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Entity Properties
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="20%">Table Type</td>
-
-<td class="tabdata" width="80%">InnoDB</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Character Set</td>
-
-<td class="tabdata" width="80%">utf8</td>
-
-</tr>
-
-<tr>
-
-<td class="tabhead" width="20%">Row Format</td>
-
-<td class="tabdata" width="80%">Default</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Attributes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Key</td>
-
-<td class="tabhead">Attribute Name</td>
-
-<td class="tabhead">Domain</td>
-
-<td class="tabhead">Data Type</td>
-
-<td class="tabhead">Not Null</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Check</td>
-
-<td class="tabhead">Default</td>
-
-<td class="tabhead">Comments</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">PK</td>
-
-<td class="tabdata">id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">PK de la tabla (correlativo)</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">tipo</td>
-
-<td class="tabdata">Varchar(32)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Tipo de widget</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">nombre</td>
-
-<td class="tabdata">Varchar(128)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Nombre del widget</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">posicion</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Posición en que se mostrará el widget</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">config</td>
-
-<td class="tabdata">Text</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Datos de configuración del widget</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">FK</td>
-
-<td class="tabdata">cuenta_id</td>
-
-<td class="tabdata">Int(10)</td>
-
-<td class="tabdata">YES</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">NO</td>
-
-<td class="tabdata">Identificador de la cuenta a la que pertenece</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Keys
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead" width="10%">Key Type</td>
-
-<td class="tabhead" width="30%">Constraint Name</td>
-
-<td class="tabhead" width="60%">Attributes</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata" width="10%">PK</td>
-
-<td class="tabdata" width="30%">PK_widget</td>
-
-<td class="tabdata" width="60%">id</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-<div class="caption2">
-
-Indexes
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabhead">Index Name</td>
-
-<td class="tabhead">Attributes</td>
-
-<td class="tabhead">Unique</td>
-
-<td class="tabhead">Descending</td>
-
-<td class="tabhead">Clustered</td>
-
-</tr>
-
-<tr>
-
-<td class="tabdata">fk_widget_cuenta1</td>
-
-<td class="tabdata">cuenta_id</td>
-
-<td class="tabdata">NO</td>
-
-</tr>
-
-</tbody>
-
+# Accion
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>accion</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombre</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre de la acción</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>tipo</td>
+    <td></td>
+    <td>Varchar(32)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Tipo de acción: &quot;enviar_correo&quot;, &quot;webservice&quot; o &quot;variable&quot;</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>extra</td>
+    <td></td>
+    <td>Text</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Guarda los datos ingresados en el formulario, independiente del tipo de acción escogida</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>proceso_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del proceso al cual pertenece la acción</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_accion</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>fk_trigger_proceso1</td>
+    <td>proceso_id</td>
+    <td>NO</td>
+    <td></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Almacena las acciones que puede realizar un Proceso en algun Evento</td>
+  </tr>
+</table>
+
+
+# acontecimiento 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>acontecimiento</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>latin1</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>estado</td>
+    <td></td>
+    <td>Tinyint(1)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Si esta disponible el acontecimiento</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>evento_externo_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del evento externo</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>etapa_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la etapa a la que corresponde el acontecimiento</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_acontecimiento</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>ac_evento_externo_foreign_key</td>
+    <td>evento_externo_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>ac_etapa_foreign_key</td>
+    <td>etapa_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Evento que utiliza un servicio externo</td>
+  </tr>
+</table>
+
+
+# auditoria_operaciones 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>auditoria_operaciones</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>latin1</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>fecha</td>
+    <td></td>
+    <td>Datetime</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Fecha y hora exacta en que se realiza la acción</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>motivo</td>
+    <td></td>
+    <td>Varchar(512)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Motivo de la modificación ingresada por el usuario</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>detalles</td>
+    <td></td>
+    <td>Text</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Datos cambiados en la acción en formato JSON</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>operacion</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Acción realizada</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>usuario</td>
+    <td></td>
+    <td>Varchar(390)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Datos el usuario que realiza la acción</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>proceso</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del proceso en donde se realiza la acción</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>cuenta_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la cuenta en donde se realiza la acción</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_auditoria_operaciones</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>fk_cuenta</td>
+    <td>cuenta_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Almacena las acciones auditadas en el sistema</td>
+  </tr>
+</table>
+
+
+# campo 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>campo</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del campo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombre</td>
+    <td></td>
+    <td>Varchar(32)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre del campo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>readonly</td>
+    <td></td>
+    <td>Tinyint(1)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'0'</td>
+    <td>Si es de  solo lectura (solo lo tiene los que permiten ingresar datos)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>valor_default</td>
+    <td></td>
+    <td>Text</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Valor por defecto que tendrá el campo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>posicion</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Posición con  respecto al eje X, no existe posicion en el eje Y (solo un campo por posición)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>tipo</td>
+    <td></td>
+    <td>Varchar(32)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Tipo de campo</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>formulario_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del formulario al que pertenece el campo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>etiqueta</td>
+    <td></td>
+    <td>Text</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Descripción o texto que mostrará el campo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>ayuda</td>
+    <td></td>
+    <td>Text</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Texto que entrega mas información con respecto al campo, la información se despliega baja el campo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>validacion</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Reglas de validación del campo en un arreglo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>dependiente_tipo</td>
+    <td></td>
+    <td>Enum(string', 'regex')</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'string'</td>
+    <td>Si el valor del campo se comparara con un valor &quot;string&quot; o una expresión regular &quot;regex&quot;</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>dependiente_campo</td>
+    <td></td>
+    <td>Varchar(64)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Si depende del valor de otro campo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>dependiente_valor</td>
+    <td></td>
+    <td>Varchar(256)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Valor que debe tener el campo dependiente</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>datos</td>
+    <td></td>
+    <td>Text</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Guarda los datos ingresados en el campo</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>documento_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de un documento previamente diseñado en el proceso, el cual será descargado al hacer clic sobre el campo (solo lo utiliza el campo de tipo &quot;Documento&quot;)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>extra</td>
+    <td></td>
+    <td>Text</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Guarda información adicional que se requiera guardar del campo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>dependiente_relacion</td>
+    <td></td>
+    <td>Enum(==','!=')</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'=='</td>
+    <td>Operador que comparará la dependencia, puede ser &quot;=&quot; o &quot;!=&quot;</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>agenda_campo</td>
+    <td></td>
+    <td>Bigint(20)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Identificador de la agenda</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_campo</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>fk_campo_formulario1</td>
+    <td>formulario_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>fk_campo_documento1</td>
+    <td>documento_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Contiene la informacíon de un campo de un formulario o documento</td>
+  </tr>
+</table>
+
+
+# conexion 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>conexion</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>tarea_id_origen</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la tarea origen</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>tarea_id_destino</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la tarea destino</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>tipo</td>
+    <td></td>
+    <td>Enum(secuencial', 'evaluacion', 'paralelo', 'paralelo_evaluacion', 'union')</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Tipo de conexión: 'secuencial', 'evaluacion', 'paralelo', 'paralelo_evaluacion' y 'union'</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>regla</td>
+    <td></td>
+    <td>Varchar(256)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Regla que se debe cumplir para que llegue a la tarea destino</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_conexion</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>tarea_origen_destino</td>
+    <td>tarea_id_origen, tarea_id_destino</td>
+    <td>YES</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>fk_ruta_tarea</td>
+    <td>tarea_id_origen</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>fk_ruta_tarea1</td>
+    <td>tarea_id_destino</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Une a dos tareas</td>
+  </tr>
+</table>
+
+
+# config 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>config</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>latin1</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>idpar</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador que indica el tipo de configuración</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>endpoint</td>
+    <td></td>
+    <td>Varchar(50)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Texto que indica el tipo de configuración</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombre</td>
+    <td></td>
+    <td>Varchar(50)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre del parámetro</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombre_visible</td>
+    <td></td>
+    <td>Varchar(50)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Nombre de la configuración que se muestra al usuario</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>cuenta_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Identificador de la cuenta a la que pertenece la configuración</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_config</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Configuración de temas generales de la cuenta</td>
+  </tr>
+</table>
+
+
+# config_general 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>config_general</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>latin1</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>componente</td>
+    <td></td>
+    <td>Varchar(45)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Componente que usará con configuración</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>cuenta</td>
+    <td></td>
+    <td>Int(2)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Contador de la configuración</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>llave</td>
+    <td></td>
+    <td>Varchar(80)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Clave del datos de configuración</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>valor</td>
+    <td></td>
+    <td>Varchar(256)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Datos de configuración de la llave</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_config_general</td>
+    <td>componente, cuenta, llave</td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Configuración de temas generales de SIMPLE</td>
+  </tr>
+</table>
+
+
+# cuenta 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>cuenta</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombre</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre de la cuenta, será subdominio de simple</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombre_largo</td>
+    <td></td>
+    <td>Varchar(256)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Título que se mostrará en el sitio que se mostrará al usuario frontend</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>mensaje</td>
+    <td></td>
+    <td>Text</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Mensaje de bienvenida del sitio que se mostrará al usuario frontend</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>logo</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Logo de la cuenta</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>api_token</td>
+    <td></td>
+    <td>Varchar(32)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Token de comunicación con ClaveUnica</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>descarga_masiva</td>
+    <td></td>
+    <td>Tinyint(1)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'1'</td>
+    <td>Indica si se puede descargar la cuenta o partes de ella</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>client_id</td>
+    <td></td>
+    <td>Varchar(64)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Identificador de la cuenta en ClaveUnica</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>client_secret</td>
+    <td></td>
+    <td>Varchar(64)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Identificador secreto de la cuenta en ClaveUnica</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_cuenta</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>nombre</td>
+    <td>nombre</td>
+    <td>YES</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Configuración de una cuenta (manager)</td>
+  </tr>
+</table>
+
+
+# cuenta_has_config 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>cuenta_has_config</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>latin1</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>idpar</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador que indica el tipo de configuración | 1=plantillas, 2=modelador</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>config_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del dato configurado</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>cuenta_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la cuenta a la que pertenece la configuración</td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Contiene configuraciones genericas de una cuenta, como, la plantilla o el modelador que usa</td>
+  </tr>
+</table>
+
+
+# dato_seguimiento 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>dato_seguimiento</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombre</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre del seguimiento</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>valor</td>
+    <td></td>
+    <td>Mediumtext</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Datos a los que se le realiza seguimiento</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>etapa_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la etapa a la que corresponde el seguimiento</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_dato_seguimiento</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>nombre_etapa</td>
+    <td>nombre, etapa_id</td>
+    <td>YES</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>fk_dato_seguimiento_etapa1</td>
+    <td>etapa_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Datos de auditoria que contiene los cambios realizados a una Etapa</td>
+  </tr>
+</table>
+
+
+# documento 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>documento</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>tipo</td>
+    <td></td>
+    <td>Enum(blanco', 'certificado')</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'blanco'</td>
+    <td>Tipo de documento: blanco o certificado</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombre</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre del documento</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>contenido</td>
+    <td></td>
+    <td>Text</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Contenido del documento en formato HTML junto con expresiones SIMPLE</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>servicio</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Servicio que emite el documento</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>servicio_url</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>URI de la pagina web del servicio</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>logo</td>
+    <td></td>
+    <td>Varchar(256)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Logo del servicio (ubicación del archivo subido)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>timbre</td>
+    <td></td>
+    <td>Varchar(256)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Timbre del servicio (ubicación del archivo subido)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>firmador_nombre</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre de la persona que firma el documento</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>firmador_cargo</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Cargo de la persona que firma el documento</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>firmador_servicio</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Servicio al que pertenece la persona que firma</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>firmador_imagen</td>
+    <td></td>
+    <td>Varchar(256)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Imagen con al firma de la persona (ubicación del archivo subido)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>validez</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Cantidad de días de validez (Dejar en blanco para periodo ilimitado, 0 para no mostrar validez)</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>hsm_configuracion_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la firma eletronica avanzada que se utilizará</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>proceso_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del proceso al que pertenece el documento</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>subtitulo</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Subtítulo del certificado</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>titulo</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Título del certificado</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>validez_habiles</td>
+    <td></td>
+    <td>Tinyint(1)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Indicar si los días de validez incluyen solo días hábiles</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>tamano</td>
+    <td></td>
+    <td>Enum(letter', 'legal')</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'letter'</td>
+    <td>Tamaño de la página: carta u oficio</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_documento</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>fk_documento_proceso1</td>
+    <td>proceso_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>hsm_configuracion_id</td>
+    <td>hsm_configuracion_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Documento que se muestra al usuario</td>
+  </tr>
+</table>
+
+
+# etapa 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>etapa</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>tarea_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la tarea a la cual pertenece la etapa</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>usuario_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Usuario que realiza la etapa</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>pendiente</td>
+    <td></td>
+    <td>Tinyint(1)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Indica si la etapa esta pendiente</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>etapa_ancestro_split_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>vencimiento_at</td>
+    <td></td>
+    <td>Date</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Indica la fecha de vencimiento de la etapa</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>created_at</td>
+    <td></td>
+    <td>Datetime</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Indica la fecha de creación de la etapa</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>updated_at</td>
+    <td></td>
+    <td>Datetime</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Indica la fecha de la última modificación realizada a la etapa</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>ended_at</td>
+    <td></td>
+    <td>Datetime</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Indica la fecha en que se finalizó la etapa</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>tramite_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del trámite al cual pertenece la etapa</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_etapa</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>fk_etapa_tarea1</td>
+    <td>tarea_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>fk_etapa_usuario1</td>
+    <td>usuario_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>fk_etapa_tramite1</td>
+    <td>tramite_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>etapa_ancestro_split_id</td>
+    <td>etapa_ancestro_split_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Contiene las etapas de un trámite</td>
+  </tr>
+</table>
+
+
+# evento 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>evento</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>regla</td>
+    <td></td>
+    <td>Varchar(512)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Condición que debe ocurrir para que se ejecute el evento</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>instante</td>
+    <td></td>
+    <td>Enum(antes', 'despues')</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Indica cuando se realiza la acción: 'antes' o 'despues' de hacer la tarea</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>tarea_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la tarea a la que pertenece el evento</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>accion_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la acción que se ejecutará en el evento</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>paso_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del paso en que ejecutará el evento</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>evento_externo_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del evento externo, si es que existiera</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_evento</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>fk_evento_tarea1</td>
+    <td>tarea_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>fk_evento_accion1</td>
+    <td>accion_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>paso_id</td>
+    <td>paso_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>fke_evento_externo_foreign_key</td>
+    <td>evento_externo_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Configuración de algun servicio que se desea ejecutar</td>
+  </tr>
+</table>
+
+
+# evento_externo 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>evento_externo</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>latin1</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombre</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre del evento</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>metodo</td>
+    <td></td>
+    <td>Enum(GET', 'POST', 'PUT')</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Método del servicio al que debe consultar</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>url</td>
+    <td></td>
+    <td>Varchar(256)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>URI del servicio a la que debe consultar</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>mensaje</td>
+    <td></td>
+    <td>Text</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Mensaje que enviará al servicio</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>regla</td>
+    <td></td>
+    <td>Text</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Regla de negocio que debe ser verdad para que se pueda ejecutar el servicio</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>tarea_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la tarea que utiliza el servicio</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>opciones</td>
+    <td></td>
+    <td>Text</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Propiedades que se enviarán al servicio</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_evento_externo</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>eetarea_foreign_key</td>
+    <td>tarea_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Configuración de algun servicio externo que se desea ejecutar</td>
+  </tr>
+</table>
+
+
+# feriado 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>feriado</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>fecha</td>
+    <td></td>
+    <td>Date</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Fecha del dia que es feriado</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_feriado</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>fecha_UNIQUE</td>
+    <td>fecha</td>
+    <td>YES</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Indica los dias que son feriados</td>
+  </tr>
+</table>
+
+
+# file 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>file</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>filename</td>
+    <td></td>
+    <td>Varchar(255)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre del archivo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>tipo</td>
+    <td></td>
+    <td>Enum(dato', 'documento')</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Tipo de archivo: 'dato' o 'documento'</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>llave</td>
+    <td></td>
+    <td>Varchar(12)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Clave para ver el documento</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>llave_copia</td>
+    <td></td>
+    <td>Varchar(40)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Clave para obtener la copia del documento</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>llave_firma</td>
+    <td></td>
+    <td>Varchar(12)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Clave para poder firmar con token el documento</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>validez</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Indica los dias de validez que tiene el archivo</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>tramite_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del trámite al cual pertenece el archivo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>created_at</td>
+    <td></td>
+    <td>Datetime</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Fecha de creación del archivo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>updated_at</td>
+    <td></td>
+    <td>Datetime</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Fecha de la última actualización del archivo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>validez_habiles</td>
+    <td></td>
+    <td>Tinyint(1)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Indica si los dias de validez del archivo incluye solo a dias habiles o no</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_file</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>filename_tipo</td>
+    <td>filename, tipo</td>
+    <td>YES</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>fk_file_tramite1</td>
+    <td>tramite_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Almacena los datos de todos los archivos que se suben a la cuenta</td>
+  </tr>
+</table>
+
+
+# formulario 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>formulario</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombre</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre del fomulario</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>proceso_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del proceso al cual pertenece</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_formulario</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>fk_formulario_proceso1</td>
+    <td>proceso_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Formulario web que se muestra al usuario para que ingrese datos</td>
+  </tr>
+</table>
+
+
+# grupo_usuarios 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>grupo_usuarios</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del grupo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombre</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre del grupo</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>cuenta_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la cuenta</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_grupo_usuarios</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>grupo_usuarios_UNIQUE</td>
+    <td>cuenta_id, nombre</td>
+    <td>YES</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>fk_grupo_usuarios_cuenta1</td>
+    <td>cuenta_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Contiene a los grupos de usuarios</td>
+  </tr>
+</table>
+
+
+# grupo_usuarios_has_usuario 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>grupo_usuarios_has_usuario</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PFK</td>
+    <td>grupo_usuarios_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del grupo de usuarios</td>
+  </tr>
+  <tr>
+    <td>PFK</td>
+    <td>usuario_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del usuario</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_grupo_usuarios_has_usuario</td>
+    <td>grupo_usuarios_id, usuario_id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>fk_grupo_usuarios_has_usuario_usuario1</td>
+    <td>usuario_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>fk_grupo_usuarios_has_usuario_grupo_usuarios1</td>
+    <td>grupo_usuarios_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Contiene a los usuarios que pertenecen a un grupo de usuario</td>
+  </tr>
+</table>
+
+
+# hsm_configuracion 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>hsm_configuracion</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombre</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre del la firma eletrónica avanzada HSM</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>cuenta_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la cuenta a la que pertenece la configuración de firma electrónica avanzada</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_hsm_configuracion</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>nombre_UNIQUE</td>
+    <td>nombre</td>
+    <td>YES</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>fk_hsm_configuracion_cuenta1</td>
+    <td>cuenta_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Contiene las Firmas Electronicas Avanzadas de un documento</td>
+  </tr>
+</table>
+
+
+# migration_version 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>migration_version</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>version</td>
+    <td></td>
+    <td>Int(11)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Etapa ancestro que provocó la separación del flujo. (Sirve para calcular cuando se puede hacer la union del flujo)</td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Contiene las versiones de los fuentes de SIMPLE</td>
+  </tr>
+</table>
+
+
+# paso 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>paso</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>orden</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Orden en que se ejecutará el paso</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>modo</td>
+    <td></td>
+    <td>Enum(edicion', 'visualizacion')</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Como se accederá al formulario: 'edicion' o 'visualizacion'</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>regla</td>
+    <td></td>
+    <td>Varchar(512)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>La condicion que se debe cumplir para que se ejecute el paso</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>formulario_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de formulario que se utilizará</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>tarea_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la tarea a la que pertence el paso</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_paso</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>fk_paso_formulario1</td>
+    <td>formulario_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>fk_paso_tarea1</td>
+    <td>tarea_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Contiene los pasos de una etapa</td>
+  </tr>
+</table>
+
+
+# proceso 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>proceso</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombre</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre del proceso</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>width</td>
+    <td></td>
+    <td>Varchar(8)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'100%'</td>
+    <td>Ancho del diagrama de proceso</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>height</td>
+    <td></td>
+    <td>Varchar(8)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'800px'</td>
+    <td>Alto del diagrama de proceso</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>cuenta_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la cuenta a la que pertenece el proceso</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>proc_cont</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Contador de trámites inicados por proceso</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_proceso</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>fk_proceso_cuenta1</td>
+    <td>cuenta_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Configuración de un proceso (backend) que tiene una cuenta</td>
+  </tr>
+</table>
+
+
+# reporte 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>reporte</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombre</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre del reporte</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>campos</td>
+    <td></td>
+    <td>Text</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Campos del reporte almacenados en formato JSON</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>proceso_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del proceso al que pertenece el reporte</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_reporte</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>fk_reporte_proceso1</td>
+    <td>proceso_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Información para la gestión de cada sitio</td>
+  </tr>
+</table>
+
+
+# tarea 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>tarea</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>identificador</td>
+    <td></td>
+    <td>Varchar(32)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificacion de la tarea en la hoja de trabajo</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>inicial</td>
+    <td></td>
+    <td>Tinyint(1)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'0'</td>
+    <td>Indica si es una tarea inicial o no</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombre</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre de la tarea</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>posx</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'0'</td>
+    <td>Posición con respecto al eje X en la hoja de trabajo de la tarea</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>posy</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'0'</td>
+    <td>Posición con respecto al eje Y en la hoja de trabajo de la tarea</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>asignacion</td>
+    <td></td>
+    <td>Enum(ciclica', 'manual', 'autoservicio', 'usuario')</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'ciclica'</td>
+    <td>Modo de asignación: 'ciclica','manual','autoservicio','usuario'</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>asignacion_usuario</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>ID de usuario al que se le va a asignar en caso que modo de asignacion sea 'usuario'</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>asignacion_notificar</td>
+    <td></td>
+    <td>Tinyint(1)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'0'</td>
+    <td>Indica si se le debe notificar via email al usuario que se le asigna esta tarea</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>proceso_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del proceso al que pertenece la tarea</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>almacenar_usuario</td>
+    <td></td>
+    <td>Tinyint(1)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'0'</td>
+    <td>Se almacena el usuario o no</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>almacenar_usuario_variable</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Nombre de la variable con que se debe almacenar</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>acceso_modo</td>
+    <td></td>
+    <td>Enum(grupos_usuarios', 'publico', 'registrados', 'claveunica')</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'grupos_usuarios'</td>
+    <td>Quienes pueden acceder: grupos_usuarios, publico o registrados</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>activacion</td>
+    <td></td>
+    <td>Enum(si', 'no', 'entre_fechas')</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'si'</td>
+    <td>Inidica cuando está activa la tarea: 'si','no','entre_fechas'</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>activacion_inicio</td>
+    <td></td>
+    <td>Date</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Si es que la activacion es entre_fechas, esta seria la fecha de inicio</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>activacion_fin</td>
+    <td></td>
+    <td>Date</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Si es que la activacion es entre_fechas, esta seria la fecha de fin</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>vencimiento</td>
+    <td></td>
+    <td>Tinyint(1)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'0'</td>
+    <td>Indica si tiene vencimiento o no</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>vencimiento_valor</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'5'</td>
+    <td>Entero que indica el valor del vencimiento</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>vencimiento_unidad</td>
+    <td></td>
+    <td>Enum(D','W','M','Y')</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Texto que indica la unidad del vencimiento. Ej: days, weeks, months, etc.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>vencimiento_habiles</td>
+    <td></td>
+    <td>Tinyint(1)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'0'</td>
+    <td>Si solo se deben considera dias habiles para el vencimiento</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>vencimiento_notificar</td>
+    <td></td>
+    <td>Tinyint(1)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'0'</td>
+    <td>Indica si se debe notificar en caso de que se acerque la fecha de vencimiento</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>vencimiento_notificar_email</td>
+    <td></td>
+    <td>Varchar(255)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Indica desde cuantos dias de anticipacion se debe notificar la fecha de vencimiento</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>vencimiento_notificar_dias</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'1'</td>
+    <td>Cual es el email donde se debe notificar</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>grupos_usuarios</td>
+    <td></td>
+    <td>Text</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>En caso que el modo de acceso sea grupos_usuarios, aqui se listan separados por coma los grupos.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>paso_confirmacion</td>
+    <td></td>
+    <td>Tinyint(1)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'1'</td>
+    <td>Boolean que indica si se debe incorporar una última pantalla de confirmación antes de avanzar la tarea</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>previsualizacion</td>
+    <td></td>
+    <td>Text</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Texto de previsualizacion de la tarea al aparecer en las bandejas de entrada</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>externa</td>
+    <td></td>
+    <td>Tinyint(1)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'0'</td>
+    <td>Indica si la tarea es externa para que pueda ejecutar servicios</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_tarea</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>identificador_proceso</td>
+    <td>identificador, proceso_id</td>
+    <td>YES</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>fk_tarea_proceso1</td>
+    <td>proceso_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Tareas que tiene un proceso</td>
+  </tr>
+</table>
+
+
+# tarea_has_grupo_usuarios 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>tarea_has_grupo_usuarios</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PFK</td>
+    <td>tarea_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la tarea que se asocia al grupo de usuarios</td>
+  </tr>
+  <tr>
+    <td>PFK</td>
+    <td>grupo_usuarios_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del grupo de usuarios</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_tarea_has_grupo_usuarios</td>
+    <td>tarea_id, grupo_usuarios_id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>fk_tarea_has_grupo_usuarios_grupo_usuarios1</td>
+    <td>grupo_usuarios_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>fk_tarea_has_grupo_usuarios_tarea1</td>
+    <td>tarea_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Une una tarea a un grupo de usuarios</td>
+  </tr>
+</table>
+
+
+# tramite 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>tramite</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>proceso_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador del proceso al que pertenece el trámite</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>pendiente</td>
+    <td></td>
+    <td>Tinyint(1)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Indica si el trámite ya se realizó o no</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>created_at</td>
+    <td></td>
+    <td>Datetime</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Fecha de Inicio del Trámite</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>updated_at</td>
+    <td></td>
+    <td>Datetime</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Fecha de Modificación del Trámite</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>ended_at</td>
+    <td></td>
+    <td>Datetime</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Fecha de Finalización del Trámite</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>tramite_proc_cont</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Dias vencidos de etapas actuales del Trámite</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_tramite</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>fk_tramite_proceso1</td>
+    <td>proceso_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Datos que relleno un usuario de un proceso</td>
+  </tr>
+</table>
+
+
+# usuario 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>usuario</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>usuario</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>username</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>password</td>
+    <td></td>
+    <td>Varchar(256)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Contraseña del usuario (encriptada)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>rut</td>
+    <td></td>
+    <td>Varchar(16)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>RUN de la persona</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombres</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Nombres</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>apellido_paterno</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Apellido paterno</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>apellido_materno</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Apellido materno</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>email</td>
+    <td></td>
+    <td>Varchar(255)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Correo electrónico del usuario</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>registrado</td>
+    <td></td>
+    <td>Tinyint(1)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'1'</td>
+    <td>Indica si el usuario está  registrado completamente</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>vacaciones</td>
+    <td></td>
+    <td>Tinyint(1)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'0'</td>
+    <td>Indica si el usuario está  disponible o no</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>cuenta_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la cuenta a la que pertenece el usuario</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>salt</td>
+    <td></td>
+    <td>Varchar(32)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Contiene 32 caracteres alfanuméricos generados aleatoriamente, para agregar mayor complejidad a la contraseña</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>open_id</td>
+    <td></td>
+    <td>Tinyint(1)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>'0'</td>
+    <td>Indica si la creacion del usuario se realizó a traves de ClaveUnica</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>reset_token</td>
+    <td></td>
+    <td>Varchar(40)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Token que se envia al usuario cuando quiere reestablecer su contraseña, contiene 16 caracteres alfanuméricos aleatorios</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>created_at</td>
+    <td></td>
+    <td>Datetime</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>fecha de creacion</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>updated_at</td>
+    <td></td>
+    <td>Datetime</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>fecha de ultima modificacion</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_usuario</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>usuario_UNIQUE</td>
+    <td>usuario, open_id</td>
+    <td>YES</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>fk_usuario_cuenta1</td>
+    <td>cuenta_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>email_idx</td>
+    <td>email, open_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>rut_idx</td>
+    <td>rut</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Contiene los usuarios que tienen acceso al modulo FrontEnd</td>
+  </tr>
+</table>
+
+
+# usuario_backend 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>usuario_backend</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>email</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Correo electrónico del usuario, utilizado como usuario de autenticación</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>password</td>
+    <td></td>
+    <td>Varchar(255)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Contraseña del usuario (encriptada)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombre</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre de usuario</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>apellidos</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Apellidos del usuario</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>rol</td>
+    <td></td>
+    <td>Varchar(150)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Almacena los roles (nombre) separados por coma (,)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>salt</td>
+    <td></td>
+    <td>Varchar(32)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Contiene 32 caracteres alfanuméricos generados aleatoriamente, que se agregan a la contraseña para agregar mayor complejidad a esta</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>reset_token</td>
+    <td></td>
+    <td>Varchar(40)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Token que se envia al usuario cuando quiere reestablecer su contraseña, contiene 16 caracteres alfanuméricos aleatorios</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>cuenta_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la cuenta a la que pertenece el usuario</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>procesos</td>
+    <td></td>
+    <td>Varchar(150)</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NULL</td>
+    <td>Almacena los procesos (id) separados por coma (,) sobre lo</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_usuario_backend</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>fk_usuario_backend_cuenta1</td>
+    <td>cuenta_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Contiene los usuarios que tienen acceso al modulo BackEnd</td>
+  </tr>
+</table>
+
+
+# usuario_manager 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>usuario_manager</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>usuario</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre de usuario de autenticación</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>password</td>
+    <td></td>
+    <td>Varchar(255)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Contraseña del usuario (encriptada)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombre</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre de usuario</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>apellidos</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Apellidos del usuario</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>salt</td>
+    <td></td>
+    <td>Varchar(32)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Contiene 32 caracteres alfanuméricos generados aleatoriamente, para agregar mayor complejidad a la contraseña</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_usuario_manager</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Contiene los usuarios que tienen acceso al modulo Manager</td>
+  </tr>
+</table>
+
+
+# widget 
+### General Info
+<table>
+  <tr>
+    <td>Caption</td>
+    <td>widget</td>
+  </tr>
+</table>
+<br>
+### Entity Properties
+<table>
+  <tr>
+    <td>Table Type</td>
+    <td>InnoDB</td>
+  </tr>
+  <tr>
+    <td>Character Set</td>
+    <td>utf8</td>
+  </tr>
+  <tr>
+    <td>Row Format</td>
+    <td>Default</td>
+  </tr>
+</table>
+<br>
+### Attributes
+<table>
+  <tr>
+    <td>Key</td>
+    <td>Attribute Name</td>
+    <td>Domain</td>
+    <td>Data Type</td>
+    <td>Not Null</td>
+    <td>Unique</td>
+    <td>Check</td>
+    <td>Default</td>
+    <td>Comments</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>PK de la tabla (correlativo)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>tipo</td>
+    <td></td>
+    <td>Varchar(32)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Tipo de widget</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>nombre</td>
+    <td></td>
+    <td>Varchar(128)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Nombre del widget</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>posicion</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Posición en que se mostrará el widget</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>config</td>
+    <td></td>
+    <td>Text</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Datos de configuración del widget</td>
+  </tr>
+  <tr>
+    <td>FK</td>
+    <td>cuenta_id</td>
+    <td></td>
+    <td>Int(10)</td>
+    <td>YES</td>
+    <td>NO</td>
+    <td>NO</td>
+    <td></td>
+    <td>Identificador de la cuenta a la que pertenece</td>
+  </tr>
+</table>
+<br>
+### Keys
+<table>
+  <tr>
+    <td>Key Type</td>
+    <td>Constraint Name</td>
+    <td>Attributes</td>
+  </tr>
+  <tr>
+    <td>PK</td>
+    <td>PK_widget</td>
+    <td>id</td>
+  </tr>
+</table>
+<br>
+### Indexes
+<table>
+  <tr>
+    <td>Index Name</td>
+    <td>Attributes</td>
+    <td>Unique</td>
+    <td>Descending</td>
+    <td>Clustered</td>
+  </tr>
+  <tr>
+    <td>fk_widget_cuenta1</td>
+    <td>cuenta_id</td>
+    <td>NO</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+<br>
+### Comments
+<table>
+  <tr>
+    <td>Contiene la configuración de ciertos artefactos que muestran informacion de una cuenta</td>
+  </tr>
 </table>
-
-<div class="caption2">
 
-Comments
-
-</div>
-
-<table class="tabformat" border="0" cellpadding="2" cellspacing="1" width="100%">
-
-<tbody>
-
-<tr>
-
-<td class="tabdata">Contiene la configuración de ciertos artefactos que muestran informacion de una cuenta</td>
-
-</tr>
-
-</tbody>
-
-</table>
 
-</div>
