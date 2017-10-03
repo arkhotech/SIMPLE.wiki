@@ -5,14 +5,16 @@
 
     Documentación SIMPLE
 
-*  [BACKEND](backend)
+* [BACKEND](backend)
 
-*  [FRONTEND](frontend)
+* [FRONTEND](frontend)
 
-*  [MANAGER](manager)
+* [MANAGER](manager)
 
-*  [Diagrama Entidad-Relación](erd)
+* Modelo
 
-*  [Modelo de Datos](modelo_de_datos)
+  - [ERD](erd)
+
+  - [Tablas](tables)
 
 
