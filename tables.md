@@ -1,13 +1,14 @@
 
 # Accion
+## General Info
 <table>
   <tr>
     <td>Caption</td>
     <td>accion</td>
   </tr>
 </table>
-<br>
-### Entity Properties
+
+## Entity Properties
 <table>
   <tr>
     <td>Table Type</td>
