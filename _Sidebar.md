@@ -1,8 +1,8 @@
+* [MANAGER](manager)
+
 * [BACKEND](backend)
 
 * [FRONTEND](frontend)
-
-* [MANAGER](manager)
 
 * Modelo
 
