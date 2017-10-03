@@ -3,10 +3,13 @@
 [ir al inicio](Home)
 ---
 
-
+### General Info
 |Caption|accion|
 |---|---|
+
+### Entity properties
 |Table Type|InnoDB|
+|---|---|
 |Character Set|utf8|
 |Row Format|Default|
 
@@ -16,6 +19,8 @@
 |tipo|Varchar(32)|YES|NO|NO|Tipo de acción: "enviar_correo", "webservice" o "variable"|
 |extra|Text|NO|NO|NO|Guarda los datos ingresados en el formulario, independiente del tipo de acción escogida|
 |FK|proceso_id|Int(10)|YES|NO|NO|Identificador del proceso al cual pertenece la acción|
+
+
 |Key Type|Constraint Name|Attributes|
 |PK|PK_accion|id|
 |Index Name|Attributes|Unique|Descending|Clustered|
