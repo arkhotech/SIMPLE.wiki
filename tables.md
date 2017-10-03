@@ -2,6 +2,21 @@
 # Unidad de Gobierno Digital
 [ir al inicio](Home)
 ---
+<table>
+
+<tbody>
+
+<tr>
+
+<td>Caption</td>
+
+<td>accion</td>
+
+</tr>
+
+</tbody>
+
+</table>
 
 # Acción
 ### General Info
