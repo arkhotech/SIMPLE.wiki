@@ -8,6 +8,7 @@
 |Table Type|InnoDB|
 |Character Set|utf8|
 |Row Format|Default|
+
 |Key|Attribute Name|Domain|Data Type|Not Null|Unique|Check|Default|Comments|
 |PK|id|Int(10)|YES|NO|NO|PK de la tabla (correlativo)|
 |nombre|Varchar(128)|YES|NO|NO|Nombre de la acción|
