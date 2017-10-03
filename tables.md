@@ -15,7 +15,7 @@
 
 ### Attributes
 |Key|Attribute Name|Domain|Data Type|Not Null|Unique|Check|Default|Comments|
-|---|---|
+|---|---|---|---|---|---|---|---|---|
 |PK|id|Int(10)|YES|NO|NO|PK de la tabla (correlativo)|
 |nombre|Varchar(128)|YES|NO|NO|Nombre de la acción|
 |tipo|Varchar(32)|YES|NO|NO|Tipo de acción: "enviar_correo", "webservice" o "variable"|
