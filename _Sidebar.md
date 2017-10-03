@@ -8,6 +8,4 @@
 
   - [ERD](erd)
 
-  - [Modelo de Datos](modelo_de_datos)
-
   - [Tablas](tables)
