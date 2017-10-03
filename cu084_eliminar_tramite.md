@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU084 - ELIMINAR TRAMITE
 
-**Caso de Uso	**  Eliminar Trámite CU084
+**Caso de Uso**  Eliminar Trámite CU084
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -31,7 +31,7 @@
 
 **Post-condición**  Se elimina un Trámite realizado por el usuario final
 
-**Propósito	**  Eliminar un Trámite realizado por el usuario final
+**Propósito**  Eliminar un Trámite realizado por el usuario final
 
-**Resumen	**  Permite eliminar un Trámite realizado por el usuario final
+**Resumen**  Permite eliminar un Trámite realizado por el usuario final
 

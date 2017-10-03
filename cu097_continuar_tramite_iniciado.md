@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU097 - CONTINUAR TRAMITE INICIADO
 
-**Caso de Uso	**  Continuar Trámite Iniciado CU097
+**Caso de Uso**  Continuar Trámite Iniciado CU097
 
-**Actores	**  Usuario FrontEnd
+**Actores**  Usuario FrontEnd
 
 **Referencias**  
 
@@ -26,7 +26,7 @@
 
 **Post-condición**  Se continua realizando un trámite ya iniciado por el usuario y que aún no están finalizado
 
-**Propósito	**  Continuar realizando un trámite ya iniciado por el usuario y que aún no están finalizado
+**Propósito**  Continuar realizando un trámite ya iniciado por el usuario y que aún no están finalizado
 
-**Resumen	**  Permite continuar realizando un trámite ya iniciado por el usuario y que aún no están finalizado
+**Resumen**  Permite continuar realizando un trámite ya iniciado por el usuario y que aún no están finalizado
 

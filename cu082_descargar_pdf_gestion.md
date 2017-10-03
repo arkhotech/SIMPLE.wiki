@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU082 - DESCARGAR PDF REPORTE DE GESTION
 
-**Caso de Uso	**   Descargar PDF Reporte de Gestión CU082
+**Caso de Uso**   Descargar PDF Reporte de Gestión CU082
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -30,7 +30,7 @@
 
 **Post-condición**  Se descarga en formato PDF un reporte de la Cuenta
 
-**Propósito	**  Descargar en formato PDF un reporte de la Cuenta
+**Propósito**  Descargar en formato PDF un reporte de la Cuenta
 
-**Resumen	**  Permite descargar en formato PDF un reporte de la Cuenta
+**Resumen**  Permite descargar en formato PDF un reporte de la Cuenta
 

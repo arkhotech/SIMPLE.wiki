@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU029 - AGREGAR GRUPO DE USUARIO FRONTEND
 
-**Caso de Uso	**  Agregar Grupo de Usuario FrontEnd CU029
+**Caso de Uso**  Agregar Grupo de Usuario FrontEnd CU029
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -32,9 +32,9 @@
 
 **Post-condición**  Se crea un grupo de usuario
 
-**Propósito	**  Crear un grupo de usuario
+**Propósito**  Crear un grupo de usuario
 
-**Resumen	**  Se crea un grupo de usuario y queda asociada a la cuenta actual
+**Resumen**  Se crea un grupo de usuario y queda asociada a la cuenta actual
 
  | Paso                                                                                                                                                                                        | Acción del Actor                                | Paso | Respuesta del Sistema                                                                                   | 
  | ----                                                                                                                                                                                        | -----------------                                | ---- | ---------------------                                                                                   | 

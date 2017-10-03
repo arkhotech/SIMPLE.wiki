@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU027 - ELIMINAR USUARIO FRONTEND
 
-**Caso de Uso	**  Eliminar Usuario FrontEnd CU027
+**Caso de Uso**  Eliminar Usuario FrontEnd CU027
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -32,9 +32,9 @@
 
 **Post-condición**  Se modifican los datos de un usuario
 
-**Propósito	**  Modificar los datos de un usuario
+**Propósito**  Modificar los datos de un usuario
 
-**Resumen	**  Se modifican los datos de un usuario
+**Resumen**  Se modifican los datos de un usuario
 
  | Paso                                                                                                                                                                                  | Acción del Actor                                               | Paso | Respuesta del Sistema                                                              | 
  | ----                                                                                                                                                                                  | -----------------                                               | ---- | ---------------------                                                              | 

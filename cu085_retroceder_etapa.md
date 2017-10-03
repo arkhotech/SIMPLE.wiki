@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU085 - RETROCEDER ETAPA
 
-**Caso de Uso	**  Retroceder Etapa CU085
+**Caso de Uso**  Retroceder Etapa CU085
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -31,7 +31,7 @@
 
 **Post-condición**  Se elimina una Etapa del Trámite
 
-**Propósito	**  Eliminar una Etapa del Trámite
+**Propósito**  Eliminar una Etapa del Trámite
 
-**Resumen	**  Permite eliminar una Etapa del Trámite
+**Resumen**  Permite eliminar una Etapa del Trámite
 

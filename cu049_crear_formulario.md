@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU049 - CREAR FORMULARIO
 
-**Caso de Uso	**  Crear Formulario CU049
+**Caso de Uso**  Crear Formulario CU049
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -30,7 +30,7 @@
 
 **Post-condición**  Se crea un formulario para el proceso actual
 
-**Propósito	**  Crear un formulario para el proceso actual
+**Propósito**  Crear un formulario para el proceso actual
 
-**Resumen	**  Permite crea un formulario para el proceso actual
+**Resumen**  Permite crea un formulario para el proceso actual
 

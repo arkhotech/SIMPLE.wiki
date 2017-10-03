@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU013 - ELIMINAR USUARIO BACKEND
 
-**Caso de Uso	**  Eliminar Usuario BackEnd CU013
+**Caso de Uso**  Eliminar Usuario BackEnd CU013
 
-**Actores	**  Usuario Manager
+**Actores**  Usuario Manager
 
 **Referencias**  
 
@@ -20,7 +20,7 @@
 
 **Post-condición**  Se elimina un usuario backend
 
-**Propósito	**  Eliminar una usuario backend
+**Propósito**  Eliminar una usuario backend
 
-**Resumen	**  Se elimina un usuario backend
+**Resumen**  Se elimina un usuario backend
 

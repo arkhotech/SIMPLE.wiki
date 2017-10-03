@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU088 - AUTENTICAR USUARIO CON SIMPLE
 
-**Caso de Uso	**  Autenticar Usuario con SIMPLE CU088
+**Caso de Uso**  Autenticar Usuario con SIMPLE CU088
 
-**Actores	**  Usuario FrontEnd
+**Actores**  Usuario FrontEnd
 
 **Referencias**  
 
@@ -21,7 +21,7 @@
 
 **Post-condición**  Se guarda el ID de usuario en sesión y queda autenticado
 
-**Propósito	**  Autenticar al usuario
+**Propósito**  Autenticar al usuario
 
-**Resumen	**  Permite autenticar al usuario a través de la base de datos de SIMPLE
+**Resumen**  Permite autenticar al usuario a través de la base de datos de SIMPLE
 

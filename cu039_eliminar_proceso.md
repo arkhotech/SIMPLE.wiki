@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU039 - ELIMINAR PROCESO
 
-**Caso de Uso	**  Eliminar Proceso CU039
+**Caso de Uso**  Eliminar Proceso CU039
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -32,7 +32,7 @@
 
 **Post-condición**  Se elimina un proceso del la cuenta
 
-**Propósito	**  Eliminar un proceso de la cuenta
+**Propósito**  Eliminar un proceso de la cuenta
 
-**Resumen	**  Permite eliminar un proceso de la cuenta
+**Resumen**  Permite eliminar un proceso de la cuenta
 

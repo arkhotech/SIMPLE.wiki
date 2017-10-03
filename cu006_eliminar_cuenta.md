@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU006 - ELIMINAR CUENTA
 
-**Caso de Uso	**  Eliminar Cuenta CU006
+**Caso de Uso**  Eliminar Cuenta CU006
 
-**Actores	**  Usuario Manager
+**Actores**  Usuario Manager
 
 **Referencias**  
 
@@ -20,7 +20,7 @@
 
 **Post-condición**  Se elimina una cuenta
 
-**Propósito	**  Eliminar una cuenta del sistema
+**Propósito**  Eliminar una cuenta del sistema
 
-**Resumen	**  Se elimina una cuenta
+**Resumen**  Se elimina una cuenta
 

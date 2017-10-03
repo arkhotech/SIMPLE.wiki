@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU065 - CREAR ACCION
 
-**Caso de Uso	**  Crear Acción CU065
+**Caso de Uso**  Crear Acción CU065
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -44,9 +44,9 @@
 
 **Post-condición**  Se crea una acción para el proceso actual
 
-**Propósito	**  Crear una acción para el proceso actual
+**Propósito**  Crear una acción para el proceso actual
 
-**Resumen	**  Permite crea una acción para el proceso actual. Una acción es un procedimiento que necesita hacer el proceso en algún Evento
+**Resumen**  Permite crea una acción para el proceso actual. Una acción es un procedimiento que necesita hacer el proceso en algún Evento
 
  | Paso                      | Acción del Actor                                                               | Paso | Respuesta del Sistema  |                                                                                                                                                                           
  | ----                      | -----------------                                                               | ---- | ------------------------                                                                                                                                                                           

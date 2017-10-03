@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU012 - EDITAR USUARIOS BACKEND
 
-**Caso de Uso	**  Editar Usuarios BackEnd CU012
+**Caso de Uso**  Editar Usuarios BackEnd CU012
 
-**Actores	**  Usuario Manager
+**Actores**  Usuario Manager
 
 **Referencias**  
 
@@ -36,9 +36,9 @@
 
 **Post-condición**  Se modifican los datos de un usuario backend
 
-**Propósito	**  Modificar los datos de un usuario backend
+**Propósito**  Modificar los datos de un usuario backend
 
-**Resumen	**  Se modifican los datos de un usuario backend
+**Resumen**  Se modifican los datos de un usuario backend
 
  | Paso                      | Acción del Actor                                           | Paso | Respuesta del Sistema  |                                                                 
  | ----                      | -----------------                                           | ---- | ------------------------                                                                 

@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU098 - OBTENER TRAMITES FINALIZADOS
 
-**Caso de Uso	**  Obtener Trámites Finalizados CU098
+**Caso de Uso**  Obtener Trámites Finalizados CU098
 
-**Actores	**  Usuario FrontEnd
+**Actores**  Usuario FrontEnd
 
 **Referencias**  
 
@@ -27,7 +27,7 @@
 
 **Post-condición**  Se obtienen los trámites en que ha participado el usuario y ya están finalizados
 
-**Propósito	**  Obtener los trámites en que ha participado el usuario y ya están finalizados
+**Propósito**  Obtener los trámites en que ha participado el usuario y ya están finalizados
 
-**Resumen	**  Permite obtener los trámites en que ha participado el usuario y ya están finalizados
+**Resumen**  Permite obtener los trámites en que ha participado el usuario y ya están finalizados
 

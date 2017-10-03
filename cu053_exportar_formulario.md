@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU053 - EXPORTAR FORMULARIO
 
-**Caso de Uso	**  Exportar Formulario CU053
+**Caso de Uso**  Exportar Formulario CU053
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -30,7 +30,7 @@
 
 **Post-condición**  Se exporta los datos del formulario seleccionado del proceso, incluidos sus campos
 
-**Propósito	**  Exporta los datos del documento seleccionado del proceso, incluidos sus campos
+**Propósito**  Exporta los datos del documento seleccionado del proceso, incluidos sus campos
 
-**Resumen	**  Permite exportar en un archivo los datos del formulario seleccionado del proceso, incluidos sus campos
+**Resumen**  Permite exportar en un archivo los datos del formulario seleccionado del proceso, incluidos sus campos
 

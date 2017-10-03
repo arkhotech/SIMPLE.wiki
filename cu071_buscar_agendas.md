@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU071 - BUSCAR AGENDAS
 
-**Caso de Uso	**  Buscar Agendas CU071
+**Caso de Uso**  Buscar Agendas CU071
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -32,7 +32,7 @@
 
 **Post-condición**  Se obtienen las agendas asociadas al sitio, según el filtro ingresado
 
-**Propósito	**  Obtener las agendas asociadas al sitio, según el filtro ingresado
+**Propósito**  Obtener las agendas asociadas al sitio, según el filtro ingresado
 
-**Resumen	**  Permite obtener las agendas asociadas al sitio que se está configurando, según el filtro ingresado 
+**Resumen**  Permite obtener las agendas asociadas al sitio que se está configurando, según el filtro ingresado 
 

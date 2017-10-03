@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU054 - MODIFICAR CAMPO
 
-**Caso de Uso	**  Modificar Campo CU054
+**Caso de Uso**  Modificar Campo CU054
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -27,9 +27,9 @@
 
 **Post-condición**  Se modifica un campo del formulario que se está editando
 
-**Propósito	**  Modificar un campo del formulario que se está editando
+**Propósito**  Modificar un campo del formulario que se está editando
 
-**Resumen	**  Permite modificar un campo del formulario que se está editando. Cada campo se traduce en un componente de HTML que se muestra al usuario en el FrontEnd
+**Resumen**  Permite modificar un campo del formulario que se está editando. Cada campo se traduce en un componente de HTML que se muestra al usuario en el FrontEnd
 
  | Paso                                                                                                                                                                                                    | Acción del Actor                                                      | Paso | Respuesta del Sistema                                                                         | 
  | ----                                                                                                                                                                                                    | -----------------                                                      | ---- | ---------------------                                                                         | 

@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU068 - IMPORTAR ACCION
 
-**Caso de Uso	**  Importar Acción CU068
+**Caso de Uso**  Importar Acción CU068
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -26,7 +26,7 @@
 
 **Post-condición**  Se agrega una acción al proceso
 
-**Propósito	**  Agrega una acción al proceso previamente guardado en un archivo
+**Propósito**  Agrega una acción al proceso previamente guardado en un archivo
 
-**Resumen	**  Permite agrega una acción al proceso a través de un archivo que tiene contiene los datos necesarios
+**Resumen**  Permite agrega una acción al proceso a través de un archivo que tiene contiene los datos necesarios
 

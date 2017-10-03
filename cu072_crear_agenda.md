@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU072 - CREAR AGENDA
 
-**Caso de Uso	**  Crear Agenda CU072
+**Caso de Uso**  Crear Agenda CU072
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -33,7 +33,7 @@
 
 **Post-condición**  Se crea una agenda para el sitio (cuenta) que se está configurando
 
-**Propósito	**  Crear una agenda para el sitio (cuenta) que se está configurando
+**Propósito**  Crear una agenda para el sitio (cuenta) que se está configurando
 
-**Resumen	**  Permite crear una agenda para el sitio (cuenta) que se está configurando
+**Resumen**  Permite crear una agenda para el sitio (cuenta) que se está configurando
 

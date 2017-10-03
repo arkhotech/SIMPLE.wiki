@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU033 - AGREGAR USUARIO BACKEND
 
-**Caso de Uso	**  Agregar Usuario BackEnd CU033
+**Caso de Uso**  Agregar Usuario BackEnd CU033
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -46,9 +46,9 @@
 
 **Post-condición**  Se crea un usuario que puede configurar el sitio
 
-**Propósito	**  Crear un usuario que puede configurar el sitio
+**Propósito**  Crear un usuario que puede configurar el sitio
 
-**Resumen	**  Se crea un usuario que puede configurar el sitio y se le asigna automáticamente la cuenta actual
+**Resumen**  Se crea un usuario que puede configurar el sitio y se le asigna automáticamente la cuenta actual
 
  | Paso                                                                                                                                                                                                                    | Acción del Actor                                | Paso | Respuesta del Sistema                                                                                                                | 
  | ----                                                                                                                                                                                                                    | -----------------                                | ---- | ---------------------                                                                                                                | 

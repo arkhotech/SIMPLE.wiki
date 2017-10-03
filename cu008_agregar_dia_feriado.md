@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU008 - AGREGAR DIA FERIADO
 
-**Caso de Uso	**  Agregar Día Feriado CU008
+**Caso de Uso**  Agregar Día Feriado CU008
 
-**Actores	**  Usuario Manager
+**Actores**  Usuario Manager
 
 **Referencias**  
 
@@ -20,9 +20,9 @@
 
 **Post-condición**  Se agrega un día feriado a la agenda
 
-**Propósito	**  Agregar un día feriado a la agenda
+**Propósito**  Agregar un día feriado a la agenda
 
-**Resumen	**  
+**Resumen**  
 
  | Paso                      | Acción del Actor                                                  | Paso | Respuesta del Sistema  |                                                                                                     
  | ----                      | -----------------                                                  | ---- | ------------------------                                                                                                     

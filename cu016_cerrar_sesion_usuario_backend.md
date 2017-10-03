@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU016 - CERRAR SESIÓN USUARIO BACKEND
 
-**Caso de Uso	**  Cerrar Sesión Usuario BackEnd CU016
+**Caso de Uso**  Cerrar Sesión Usuario BackEnd CU016
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -18,9 +18,9 @@
 
 **Post-condición**  Se elimina el ID de usuario de la sesión
 
-**Propósito	**  Eliminar la sesión del usuario
+**Propósito**  Eliminar la sesión del usuario
 
-**Resumen	**  El usuario cierra sesión
+**Resumen**  El usuario cierra sesión
 
  | Paso | Acción del Actor       | Paso | Respuesta del Sistema  |                                                            
  | ---- | -----------------       | ---- | ------------------------                                                            

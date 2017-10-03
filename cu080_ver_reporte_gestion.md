@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU080 - VER REPORTE DE GESTION
 
-**Caso de Uso	**  Ver Reporte de Gestión CU080
+**Caso de Uso**  Ver Reporte de Gestión CU080
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -30,7 +30,7 @@
 
 **Post-condición**  Se visualiza un reporte del proceso
 
-**Propósito	**  Visualizar un reporte del proceso
+**Propósito**  Visualizar un reporte del proceso
 
-**Resumen	**  Permite visualizar un reporte del proceso
+**Resumen**  Permite visualizar un reporte del proceso
 

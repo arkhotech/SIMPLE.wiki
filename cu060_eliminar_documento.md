@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU060 - ELIMINAR DOCUMENTO
 
-**Caso de Uso	**  Eliminar Documento CU060
+**Caso de Uso**  Eliminar Documento CU060
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -32,7 +32,7 @@
 
 **Post-condición**  Se elimina un documento del proceso
 
-**Propósito	**  Eliminar un documento del proceso
+**Propósito**  Eliminar un documento del proceso
 
-**Resumen	**  Permite eliminar un documento del proceso
+**Resumen**  Permite eliminar un documento del proceso
 

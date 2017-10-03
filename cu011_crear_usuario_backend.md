@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU011 - CREAR USUARIOS BACKEND
 
-**Caso de Uso	**  Crear Usuarios BackEnd CU011
+**Caso de Uso**  Crear Usuarios BackEnd CU011
 
-**Actores	**  Usuario Manager
+**Actores**  Usuario Manager
 
 **Referencias**  
 
@@ -36,9 +36,9 @@
 
 **Post-condición**  Se crea un usuario backend
 
-**Propósito	**  Crea un usuario backend
+**Propósito**  Crea un usuario backend
 
-**Resumen	**  Se crea un usuario backend
+**Resumen**  Se crea un usuario backend
 
  | Paso                      | Acción del Actor                                           | Paso | Respuesta del Sistema  |                                                                 
  | ----                      | -----------------                                           | ---- | ------------------------                                                                 

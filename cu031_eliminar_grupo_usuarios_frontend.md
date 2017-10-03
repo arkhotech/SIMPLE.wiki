@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU031 - ELIMINA GRUPO DE USUARIO FRONTEND
 
-**Caso de Uso	**  Eliminar Grupo de Usuario FrontEnd CU031
+**Caso de Uso**  Eliminar Grupo de Usuario FrontEnd CU031
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -30,7 +30,7 @@
 
 **Post-condición**  Se elimina un grupo de usuarios
 
-**Propósito	**  Eliminar un grupo de usuarios
+**Propósito**  Eliminar un grupo de usuarios
 
-**Resumen	**  Se elimina un grupo de usuarios
+**Resumen**  Se elimina un grupo de usuarios
 

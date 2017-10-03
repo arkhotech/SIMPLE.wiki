@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU073 - MODIFICAR AGENDA
 
-**Caso de Uso	**  Modificar Agenda CU073
+**Caso de Uso**  Modificar Agenda CU073
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -30,7 +30,7 @@
 
 **Post-condición**  Se modifican los datos de una agenda de la cuenta
 
-**Propósito	**  Modificar los datos de una agenda de la cuenta
+**Propósito**  Modificar los datos de una agenda de la cuenta
 
-**Resumen	**  Permite modificar los datos de una agenda de la cuenta
+**Resumen**  Permite modificar los datos de una agenda de la cuenta
 

@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU018 - CONFIGURAR SITIO
 
-**Caso de Uso	**  Configurar Sitio CU018
+**Caso de Uso**  Configurar Sitio CU018
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -29,7 +29,7 @@
 
 **Post-condición**  Se modifican los datos del sitio (cuenta)
 
-**Propósito	**  Modificar los datos del sitio (cuenta)
+**Propósito**  Modificar los datos del sitio (cuenta)
 
-**Resumen	**  Modificar los datos del sitio que verá el usuario al crear la cuenta
+**Resumen**  Modificar los datos del sitio que verá el usuario al crear la cuenta
 

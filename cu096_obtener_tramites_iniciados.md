@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU096 - OBTENER TRAMITES INICIADOS
 
-**Caso de Uso	**  Obtener Trámites Iniciados CU096
+**Caso de Uso**  Obtener Trámites Iniciados CU096
 
-**Actores	**  Usuario FrontEnd
+**Actores**  Usuario FrontEnd
 
 **Referencias**  
 
@@ -27,7 +27,7 @@
 
 **Post-condición**  Se obtienen los trámites iniciados por el usuario y que aún no están finalizados
 
-**Propósito	**  Obtener los trámites iniciados por el usuario y que aún no están finalizados
+**Propósito**  Obtener los trámites iniciados por el usuario y que aún no están finalizados
 
-**Resumen	**  Permite obtener los trámites iniciados por el usuario y que aún no están finalizados
+**Resumen**  Permite obtener los trámites iniciados por el usuario y que aún no están finalizados
 

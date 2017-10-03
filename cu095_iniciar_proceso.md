@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU095 - INICIAR PROCESO
 
-**Caso de Uso	**  Iniciar Proceso CU095
+**Caso de Uso**  Iniciar Proceso CU095
 
-**Actores	**  Usuario FrontEnd
+**Actores**  Usuario FrontEnd
 
 **Referencias**  
 
@@ -32,7 +32,7 @@
 
 **Post-condición**  Se crea un trámite asociado a un proceso
 
-**Propósito	**  Comenzar a realizar un trámite asociado a un proceso
+**Propósito**  Comenzar a realizar un trámite asociado a un proceso
 
-**Resumen	**  Se inicia un trámite asociado a un proceso con todas sus etapas y tareas
+**Resumen**  Se inicia un trámite asociado a un proceso con todas sus etapas y tareas
 

@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU057 - OBTENER DOCUMENTOS
 
-**Caso de Uso	**  Obtener Documentos CU057
+**Caso de Uso**  Obtener Documentos CU057
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -25,9 +25,9 @@
 
 **Post-condición**  Se obtienen los documentos asociados al proceso
 
-**Propósito	**  Obtener los documentos asociados al proceso
+**Propósito**  Obtener los documentos asociados al proceso
 
-**Resumen	**  Permite obtener los documentos asociados al proceso actual
+**Resumen**  Permite obtener los documentos asociados al proceso actual
 
  | Paso                                                                                                                                                                                                                                                                   | Acción del Actor                   | Paso | Respuesta del Sistema                                                                                                                                                                           | 
  | ----                                                                                                                                                                                                                                                                   | -----------------                   | ---- | ---------------------                                                                                                                                                                           | 

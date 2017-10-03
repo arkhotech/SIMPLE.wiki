@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU041 - EXPORTAR PROCESO
 
-**Caso de Uso	**  Exportar Proceso CU041
+**Caso de Uso**  Exportar Proceso CU041
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -38,7 +38,7 @@
 
 **Post-condición**  Se exporta los datos del proceso seleccionado del proceso, incluidos sus documentos, formularios y acciones
 
-**Propósito	**  Exporta los datos del documento seleccionado del proceso, incluidos sus documentos, formularios y acciones
+**Propósito**  Exporta los datos del documento seleccionado del proceso, incluidos sus documentos, formularios y acciones
 
-**Resumen	**  Permite exportar en un archivo los datos del formulario seleccionado del proceso, incluidos sus documentos, formularios y acciones
+**Resumen**  Permite exportar en un archivo los datos del formulario seleccionado del proceso, incluidos sus documentos, formularios y acciones
 

@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU047 - ELIMINAR CONEXION
 
-**Caso de Uso	**  Eliminar Conexión CU047
+**Caso de Uso**  Eliminar Conexión CU047
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -26,9 +26,9 @@
 
 **Post-condición**  Se elimina una conexión el modelo del proceso
 
-**Propósito	**  Eliminar una conexión en el modelo del proceso
+**Propósito**  Eliminar una conexión en el modelo del proceso
 
-**Resumen	**  Permite eliminar una conexión en el modelo del proceso
+**Resumen**  Permite eliminar una conexión en el modelo del proceso
 
  | Paso                                                                                                                                                                                                                                               | Acción del Actor                  | Paso | Respuesta del Sistema                                                                                                                                                       | 
  | ----                                                                                                                                                                                                                                               | -----------------                  | ---- | ---------------------                                                                                                                                                       | 

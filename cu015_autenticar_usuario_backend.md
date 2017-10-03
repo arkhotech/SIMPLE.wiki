@@ -57,7 +57,7 @@
 
 **Post-condición**  Se guarda el ID de usuario en sesión y queda autenticado
 
-**Propósito	**  Autenticar al usuario
+**Propósito**  Autenticar al usuario
 
-**Resumen	**  El actor ingresa su usuario y contraseña para autenticarse
+**Resumen**  El actor ingresa su usuario y contraseña para autenticarse
 

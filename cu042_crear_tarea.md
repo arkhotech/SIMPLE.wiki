@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU042 - CREAR TAREA
 
-**Caso de Uso	**  Crear Tarea CU042
+**Caso de Uso**  Crear Tarea CU042
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -38,7 +38,7 @@
 
 **Post-condición**  Se crea una tarea en el modelo del proceso
 
-**Propósito	**  Crear una tarea en el modelo del proceso
+**Propósito**  Crear una tarea en el modelo del proceso
 
-**Resumen	**  Permite generar una nueva tarea en el modelo del proceso
+**Resumen**  Permite generar una nueva tarea en el modelo del proceso
 

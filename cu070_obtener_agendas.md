@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU070 - OBTENER AGENDAS
 
-**Caso de Uso	**  Obtener Agendas CU070
+**Caso de Uso**  Obtener Agendas CU070
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -27,7 +27,7 @@
 
 **Post-condición**  Se obtienen las agendas asociadas al sitio
 
-**Propósito	**  Obtener las agendas asociadas al sitio
+**Propósito**  Obtener las agendas asociadas al sitio
 
-**Resumen	**  Permite obtener las agendas asociadas al sitio que se está configurando
+**Resumen**  Permite obtener las agendas asociadas al sitio que se está configurando
 

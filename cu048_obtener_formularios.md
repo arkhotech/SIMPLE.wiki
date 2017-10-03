@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU048 - OBTENER FORMULARIOS
 
-**Caso de Uso	**  Obtener Formularios CU048
+**Caso de Uso**  Obtener Formularios CU048
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -25,9 +25,9 @@
 
 **Post-condición**  Se obtienen los formularios asociados al proceso
 
-**Propósito	**  Obtener los formularios asociados al proceso
+**Propósito**  Obtener los formularios asociados al proceso
 
-**Resumen	**  Permite obtener los formularios asociados al proceso actual
+**Resumen**  Permite obtener los formularios asociados al proceso actual
 
  | Paso                                                                                                                                                                                                                                                      | Acción del Actor                    | Paso | Respuesta del Sistema                                                                                                                                                             | 
  | ----                                                                                                                                                                                                                                                      | -----------------                    | ---- | ---------------------                                                                                                                                                             | 

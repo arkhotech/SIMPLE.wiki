@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU066 - ELIMINAR ACCION
 
-**Caso de Uso	**  Eliminar Acción CU067
+**Caso de Uso**  Eliminar Acción CU067
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -32,9 +32,9 @@
 
 **Post-condición**  Se elimina una acción del proceso
 
-**Propósito	**  Eliminar una acción del proceso
+**Propósito**  Eliminar una acción del proceso
 
-**Resumen	**  Permite eliminar una acción del proceso
+**Resumen**  Permite eliminar una acción del proceso
 
  | Paso                                                                                                                                                                                                                                                 | Acción del Actor                                                     | Paso | Respuesta del Sistema                                                                                                                                | 
  | ----                                                                                                                                                                                                                                                 | -----------------                                                     | ---- | ---------------------                                                                                                                                | 

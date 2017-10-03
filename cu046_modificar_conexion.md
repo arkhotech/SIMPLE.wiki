@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU046 - MODIFICAR CONEXION
 
-**Caso de Uso	**  Modificar Conexión CU046
+**Caso de Uso**  Modificar Conexión CU046
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -29,7 +29,7 @@
 
 **Post-condición**  Se modifica una conexión en el modelo del proceso
 
-**Propósito	**  Modificar una conexión en el modelo del proceso
+**Propósito**  Modificar una conexión en el modelo del proceso
 
-**Resumen	**  Permite modificar una conexión en el modelo del proceso
+**Resumen**  Permite modificar una conexión en el modelo del proceso
 

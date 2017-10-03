@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU038 - MODIFICAR PROCESO
 
-**Caso de Uso	**  Modificar Proceso CU038
+**Caso de Uso**  Modificar Proceso CU038
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -26,7 +26,7 @@
 
 **Post-condición**  Se modifica un proceso
 
-**Propósito	**  Modificar un proceso
+**Propósito**  Modificar un proceso
 
-**Resumen	**  Se modifica un proceso para la cuenta actual
+**Resumen**  Se modifica un proceso para la cuenta actual
 

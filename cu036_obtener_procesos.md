@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU036 - OBTENER PROCESOS
 
-**Caso de Uso	**  Obtener Procesos CU036
+**Caso de Uso**  Obtener Procesos CU036
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -26,7 +26,7 @@
 
 **Post-condición**  Se muestran los procesos que existen en la cuenta actual
 
-**Propósito	**  Mostrar los procesos que existen en la cuenta actual
+**Propósito**  Mostrar los procesos que existen en la cuenta actual
 
-**Resumen	**  Se muestran los procesos que existen en la cuenta actual
+**Resumen**  Se muestran los procesos que existen en la cuenta actual
 

@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU050 - MODIFICAR FORMULARIO
 
-**Caso de Uso	**  Modificar Formulario CU050
+**Caso de Uso**  Modificar Formulario CU050
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -34,7 +34,7 @@
 
 **Post-condición**  Se modifica un formulario del proceso
 
-**Propósito	**  Modificar un formulario del proceso
+**Propósito**  Modificar un formulario del proceso
 
-**Resumen	**  Permite modificar un formulario del proceso
+**Resumen**  Permite modificar un formulario del proceso
 

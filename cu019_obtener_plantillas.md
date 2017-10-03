@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU019 - OBTENER PLANTILLAS
 
-**Caso de Uso	**  Obtener Plantillas CU019
+**Caso de Uso**  Obtener Plantillas CU019
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -22,7 +22,7 @@
 
 **Post-condición**  Se muestran las plantillas disponibles
 
-**Propósito	**  Mostrar las plantillas que podría usar el sitio
+**Propósito**  Mostrar las plantillas que podría usar el sitio
 
-**Resumen	**  
+**Resumen**  
 

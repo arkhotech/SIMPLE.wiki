@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU059 - MODIFICAR DOCUMENTO
 
-**Caso de Uso	**  Modificar Documento CU059
+**Caso de Uso**  Modificar Documento CU059
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -30,7 +30,7 @@
 
 **Post-condición**  Se modifican los datos de un documento del proceso
 
-**Propósito	**  Modificar los datos de un documento del proceso
+**Propósito**  Modificar los datos de un documento del proceso
 
-**Resumen	**  Permite modificar los datos de un documento del proceso
+**Resumen**  Permite modificar los datos de un documento del proceso
 

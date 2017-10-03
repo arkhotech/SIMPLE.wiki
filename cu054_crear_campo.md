@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU054 - CREAR CAMPO
 
-**Caso de Uso	**  Crear Campo CU054
+**Caso de Uso**  Crear Campo CU054
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -53,9 +53,9 @@
 
 **Post-condición**  Se agrega un campo al formulario que se está editando
 
-**Propósito	**  Agregar un campo al formulario que se está editando
+**Propósito**  Agregar un campo al formulario que se está editando
 
-**Resumen	**  Permite agregar un campo al formulario que se está editando. Cada campo se traduce en un componente de HTML que se muestra al usuario en el FrontEnd
+**Resumen**  Permite agregar un campo al formulario que se está editando. Cada campo se traduce en un componente de HTML que se muestra al usuario en el FrontEnd
 
  | Paso                                                                                                                                                                                           | Acción del Actor                                                | Paso | Respuesta del Sistema                                                                     | 
  | ----                                                                                                                                                                                           | -----------------                                                | ---- | ---------------------                                                                     | 

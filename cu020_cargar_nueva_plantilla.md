@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU020 - CARGAR NUEVA PLANTILLA
 
-**Caso de Uso	**  Cargar Nueva Plantilla CU020
+**Caso de Uso**  Cargar Nueva Plantilla CU020
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -32,9 +32,9 @@
 
 **Post-condición**  
 
-**Propósito	**  
+**Propósito**  
 
-**Resumen	**  Cargar una nueva plantilla para que se muestren los datos de otro forma al usuario final (frontend)
+**Resumen**  Cargar una nueva plantilla para que se muestren los datos de otro forma al usuario final (frontend)
 
  | Paso                      | Acción del Actor                                                                     | Paso | Respuesta del Sistema  |                                                                                                                                   
  | ----                      | -----------------                                                                     | ---- | ------------------------                                                                                                                                   

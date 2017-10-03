@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU030 - MODIFICAR GRUPO DE USUARIOS FRONTEND
 
-**Caso de Uso	**  Modificar Grupo de Usuarios FrontEnd CU030
+**Caso de Uso**  Modificar Grupo de Usuarios FrontEnd CU030
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -32,9 +32,9 @@
 
 **Post-condición**  Se modifican los datos de un usuario
 
-**Propósito	**  Modificar los datos de un usuario
+**Propósito**  Modificar los datos de un usuario
 
-**Resumen	**  Se modifican los datos de un usuario, tales como, el nombre y/o los usuarios que pertenecen a el
+**Resumen**  Se modifican los datos de un usuario, tales como, el nombre y/o los usuarios que pertenecen a el
 
  | Paso                                                                                                                                                                                                                  | Acción del Actor                                                        | Paso | Respuesta del Sistema                                                                                    | 
  | ----                                                                                                                                                                                                                  | -----------------                                                        | ---- | ---------------------                                                                                    | 

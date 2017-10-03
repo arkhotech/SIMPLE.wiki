@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU025 - AGREGAR USUARIO FRONTEND
 
-**Caso de Uso	**  Agregar Usuario FrontEnd CU025
+**Caso de Uso**  Agregar Usuario FrontEnd CU025
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -38,9 +38,9 @@
 
 **Post-condición**  Se crea un usuario
 
-**Propósito	**  Crear un usuario
+**Propósito**  Crear un usuario
 
-**Resumen	**  Se crea un usuario y se le asigna automáticamente la cuenta actual
+**Resumen**  Se crea un usuario y se le asigna automáticamente la cuenta actual
 
  | Paso                                                                                                                                                                                                                              | Acción del Actor                                | Paso | Respuesta del Sistema                                                                                                                          | 
  | ----                                                                                                                                                                                                                              | -----------------                                | ---- | ---------------------                                                                                                                          | 

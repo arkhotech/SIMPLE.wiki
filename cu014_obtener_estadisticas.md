@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU014 - OBTENER ESTADISTICAS DE TRAMITES VIGENTES
 
-**Caso de Uso	**  Obtener Estadísticas de Trámites Vigentes CU014
+**Caso de Uso**  Obtener Estadísticas de Trámites Vigentes CU014
 
-**Actores	**  Usuario Manager
+**Actores**  Usuario Manager
 
 **Referencias**  
 
@@ -20,7 +20,7 @@
 
 **Post-condición**  Se muestran los trámites en curso
 
-**Propósito	**  Saber la cantidad de trámites creados por cuenta
+**Propósito**  Saber la cantidad de trámites creados por cuenta
 
-**Resumen	**  Muestra la cantidad de trámites por cuenta, trámites por proceso de cada cuenta y ademas un detalle de cada trámite
+**Resumen**  Muestra la cantidad de trámites por cuenta, trámites por proceso de cada cuenta y ademas un detalle de cada trámite
 

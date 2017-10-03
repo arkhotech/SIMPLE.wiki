@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU055 - CREAR DOCUMENTO
 
-**Caso de Uso	**  Crear Documento CU055
+**Caso de Uso**  Crear Documento CU055
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -51,7 +51,7 @@
 
 **Post-condición**  Se crea un documento para el proceso actual
 
-**Propósito	**  Crear un documento para el proceso actual
+**Propósito**  Crear un documento para el proceso actual
 
-**Resumen	**  Permite crea un documento para el proceso actual
+**Resumen**  Permite crea un documento para el proceso actual
 

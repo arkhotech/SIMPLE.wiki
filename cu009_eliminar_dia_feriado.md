@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU009 - ELIMINAR DIA FERIADO
 
-**Caso de Uso	**  Eliminar Día Feriado CU009
+**Caso de Uso**  Eliminar Día Feriado CU009
 
-**Actores	**  Usuario Manager
+**Actores**  Usuario Manager
 
 **Referencias**  
 
@@ -22,9 +22,9 @@
 
 **Post-condición**  Se elimina un día feriado a la agenda
 
-**Propósito	**  Eliminar un día feriado a la agenda
+**Propósito**  Eliminar un día feriado a la agenda
 
-**Resumen	**  Se elimina un día feriado a la agenda
+**Resumen**  Se elimina un día feriado a la agenda
 
  | Paso                      | Acción del Actor                                                                             | Paso | Respuesta del Sistema  |                                                                      
  | ----                      | -----------------                                                                             | ---- | ------------------------                                                                      

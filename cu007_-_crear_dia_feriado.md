@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU008 - CREAR DIA FERIADO
 
-**Caso de Uso	**  Obtener Días Feriados CU008
+**Caso de Uso**  Obtener Días Feriados CU008
 
-**Actores	**  Usuario Manager
+**Actores**  Usuario Manager
 
 **Referencias   **  
 
@@ -16,9 +16,9 @@
 
 **Post-condición**  Se muestran los días feriados del servicio de agenda
 
-**Propósito	**  Conocer los días feriados del servicio de agenda
+**Propósito**  Conocer los días feriados del servicio de agenda
 
-**Resumen	**  Se muestran los días feriados del servicio de agenda
+**Resumen**  Se muestran los días feriados del servicio de agenda
 
  | Paso                      | Acción del Actor                    | Paso | Respuesta del Sistema  |                                                                                                                                                              
  | ----                      | -----------------                    | ---- | ------------------------                                                                                                                                                              

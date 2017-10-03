@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU043 - MODIFICAR TAREA
 
-**Caso de Uso	**  Modificar Tarea CU043
+**Caso de Uso**  Modificar Tarea CU043
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -62,9 +62,9 @@
 
 **Post-condición**  Se modifica una tarea en el modelo del proceso
 
-**Propósito	**  Modificar una tarea en el modelo del proceso
+**Propósito**  Modificar una tarea en el modelo del proceso
 
-**Resumen	**  Permite modificar una tarea en el modelo del proceso
+**Resumen**  Permite modificar una tarea en el modelo del proceso
 
  | Paso                                                                                                                                                                                                                          | Acción del Actor                                            | Paso | Respuesta del Sistema                                                                                                        | 
  | ----                                                                                                                                                                                                                          | -----------------                                            | ---- | ---------------------                                                                                                        | 

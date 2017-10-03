@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU062 - EXPORTAR DOCUMENTO
 
-**Caso de Uso	**  Exportar Documento CU062
+**Caso de Uso**  Exportar Documento CU062
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -28,7 +28,7 @@
 
 **Post-condición**  Se exporta los datos del documento seleccionado del proceso
 
-**Propósito	**  Exporta los datos del documento seleccionado del proceso
+**Propósito**  Exporta los datos del documento seleccionado del proceso
 
-**Resumen	**  Permite exportar en un archivo los datos del documento seleccionado del proceso
+**Resumen**  Permite exportar en un archivo los datos del documento seleccionado del proceso
 

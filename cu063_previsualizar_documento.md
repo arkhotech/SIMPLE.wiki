@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU063 - PREVISUALIZAR DOCUMENTO
 
-**Caso de Uso	**  Previsualizar Documento CU063
+**Caso de Uso**  Previsualizar Documento CU063
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -26,7 +26,7 @@
 
 **Post-condición**  Se muestra el documento tal cual como lo verá el usuario final
 
-**Propósito	**  Mostrar el documento tal cual como lo verá el usuario final
+**Propósito**  Mostrar el documento tal cual como lo verá el usuario final
 
-**Resumen	**  Permite visualizar el documento tal cual como lo verá el usuario final
+**Resumen**  Permite visualizar el documento tal cual como lo verá el usuario final
 

@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU079 - ELIMINAR REPORTE DE GESTION
 
-**Caso de Uso	**  Eliminar Reporte de Gestión CU079
+**Caso de Uso**  Eliminar Reporte de Gestión CU079
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -32,7 +32,7 @@
 
 **Post-condición**  Se elimina un reporte del proceso
 
-**Propósito	**  Eliminar un reporte del proceso
+**Propósito**  Eliminar un reporte del proceso
 
-**Resumen	**  Permite eliminar un reporte del proceso
+**Resumen**  Permite eliminar un reporte del proceso
 

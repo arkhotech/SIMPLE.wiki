@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU061 - IMPORTAR DOCUMENTO
 
-**Caso de Uso	**  Importar Documento CU061
+**Caso de Uso**  Importar Documento CU061
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -26,7 +26,7 @@
 
 **Post-condición**  Se agrega un documento al  proceso
 
-**Propósito	**  Agregar un documento al proceso previamente guardado en un archivo
+**Propósito**  Agregar un documento al proceso previamente guardado en un archivo
 
-**Resumen	**  Permite agregar un documento al proceso a través de un archivo que tiene contiene los datos necesarios
+**Resumen**  Permite agregar un documento al proceso a través de un archivo que tiene contiene los datos necesarios
 

@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU093 - MODIFICAR INFORMACION DE LA CUENTA
 
-**Caso de Uso	**  Modificar Información de la Cuenta CU093
+**Caso de Uso**  Modificar Información de la Cuenta CU093
 
-**Actores	**  Usuario FrontEnd
+**Actores**  Usuario FrontEnd
 
 **Referencias**  
 
@@ -29,7 +29,7 @@
 
 **Post-condición**  Se modifican los datos del usuario del módulo FrontEnd de SIMPLE
 
-**Propósito	**  Modificar los datos del usuario del módulo FrontEnd de SIMPLE
+**Propósito**  Modificar los datos del usuario del módulo FrontEnd de SIMPLE
 
-**Resumen	**  Se modifica los datos del usuario del módulo FrontEnd de SIMPLE
+**Resumen**  Se modifica los datos del usuario del módulo FrontEnd de SIMPLE
 

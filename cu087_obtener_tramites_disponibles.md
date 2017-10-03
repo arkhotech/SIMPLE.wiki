@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU087 - OBTENER TRAMITES DISPONIBLES
 
-**Caso de Uso	**  Obtener Trámites Disponibles CU087
+**Caso de Uso**  Obtener Trámites Disponibles CU087
 
-**Actores	**  Usuario FrontEnd
+**Actores**  Usuario FrontEnd
 
 **Referencias**  
 
@@ -23,7 +23,7 @@
 
 **Post-condición**  Se obtienen los trámites que se pueden realizar a través del sitio
 
-**Propósito	**  Obtener los trámites que se pueden realizar a través del sitio
+**Propósito**  Obtener los trámites que se pueden realizar a través del sitio
 
-**Resumen	**  Permite obtener los trámites que se pueden realizar a través del sitio
+**Resumen**  Permite obtener los trámites que se pueden realizar a través del sitio
 

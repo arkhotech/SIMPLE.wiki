@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU077 - CREAR REPORTE DE GESTION
 
-**Caso de Uso	**  Crear Reporte de Gestión CU077
+**Caso de Uso**  Crear Reporte de Gestión CU077
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -32,7 +32,7 @@
 
 **Post-condición**  Se crea un reporte para gestionar un proceso de la cuenta
 
-**Propósito	**  Crear un reporte para gestionar un proceso de la cuenta
+**Propósito**  Crear un reporte para gestionar un proceso de la cuenta
 
-**Resumen	**  Permite crear un reporte para gestionar un proceso de la cuenta
+**Resumen**  Permite crear un reporte para gestionar un proceso de la cuenta
 

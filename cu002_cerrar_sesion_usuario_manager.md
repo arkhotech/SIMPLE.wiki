@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU002 - CERRAR SESIÓN USUARIO MANAGER
 
-**Caso de Uso	**  Cerrar Sesión Usuario Manager CU002
+**Caso de Uso**  Cerrar Sesión Usuario Manager CU002
 
-**Actores	**  Usuario Manager
+**Actores**  Usuario Manager
 
 **Referencias**  
 
@@ -16,9 +16,9 @@
 
 **Post-condición**  Se elimina el ID de usuario de la sesión
 
-**Propósito	**  Eliminar la sesión del usuario
+**Propósito**  Eliminar la sesión del usuario
 
-**Resumen	**  El usuario cierra sesión
+**Resumen**  El usuario cierra sesión
 
  | Paso | Acción del Actor       | Paso | Respuesta del Sistema  |                                                            
  | ---- | -----------------       | ---- | ------------------------                                                            

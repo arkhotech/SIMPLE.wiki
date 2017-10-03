@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU091 - REGISTRAR USUARIO
 
-**Caso de Uso	**  Registrar Usuario CU091
+**Caso de Uso**  Registrar Usuario CU091
 
-**Actores	**  Usuario FrontEnd
+**Actores**  Usuario FrontEnd
 
 **Referencias**  
 
@@ -30,7 +30,7 @@
 
 **Post-condición**  Se registra un usuario para usarlo en el módulo FrontEnd de SIMPLE
 
-**Propósito	**  Registrar un usuario en el módulo FrontEnd de SIMPLE
+**Propósito**  Registrar un usuario en el módulo FrontEnd de SIMPLE
 
-**Resumen	**  Se crea un usuario para usar en el módulo FrontEnd de SIMPLE
+**Resumen**  Se crea un usuario para usar en el módulo FrontEnd de SIMPLE
 

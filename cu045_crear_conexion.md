@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU045 - CREAR CONEXION
 
-**Caso de Uso	**  Crear Conexión CU045
+**Caso de Uso**  Crear Conexión CU045
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -33,7 +33,7 @@
 
 **Post-condición**  Se crea una conexión entre dos tareas del modelo de proceso
 
-**Propósito	**  Crear una conexión entre dos tareas del modelo de proceso
+**Propósito**  Crear una conexión entre dos tareas del modelo de proceso
 
-**Resumen	**  Permite unir dos tareas del modelo de procesos
+**Resumen**  Permite unir dos tareas del modelo de procesos
 

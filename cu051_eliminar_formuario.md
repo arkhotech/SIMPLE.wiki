@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU051 - ELIMINAR FORMULARIO
 
-**Caso de Uso	**  Eliminar Formulario CU051
+**Caso de Uso**  Eliminar Formulario CU051
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -32,7 +32,7 @@
 
 **Post-condición**  Se elimina un formulario del proceso
 
-**Propósito	**  Eliminar un formulario del proceso
+**Propósito**  Eliminar un formulario del proceso
 
-**Resumen	**  Permite eliminar un formulario del proceso
+**Resumen**  Permite eliminar un formulario del proceso
 

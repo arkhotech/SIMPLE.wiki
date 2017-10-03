@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU021 - SELECCIONAR PLANTILLA
 
-**Caso de Uso	**  Seleccionar Plantilla CU021
+**Caso de Uso**  Seleccionar Plantilla CU021
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -26,7 +26,7 @@
 
 **Post-condición**  Se selecciona la plantilla que usará el sitio
 
-**Propósito	**  Seleccionar la plantilla que usará el sitio
+**Propósito**  Seleccionar la plantilla que usará el sitio
 
-**Resumen	**  Se selecciona la plantilla que usará el sitio
+**Resumen**  Se selecciona la plantilla que usará el sitio
 

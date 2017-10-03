@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU023 - SELECCIONAR MODELADORES
 
-**Caso de Uso	**  Seleccionar Modeladores CU023
+**Caso de Uso**  Seleccionar Modeladores CU023
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -30,7 +30,7 @@
 
 **Post-condición**  Mostrar los modeladores disponibles
 
-**Propósito	**  Obtener los modeladores que se pueden usar
+**Propósito**  Obtener los modeladores que se pueden usar
 
-**Resumen	**  Se muestran los modeladores se pueden usar
+**Resumen**  Se muestran los modeladores se pueden usar
 

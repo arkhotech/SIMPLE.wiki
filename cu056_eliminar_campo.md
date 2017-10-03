@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU056 - ELIMINAR CAMPO
 
-**Caso de Uso	**  Modificar Campo CU056
+**Caso de Uso**  Modificar Campo CU056
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -25,9 +25,9 @@
 
 **Post-condición**  Se elimina un campo del formulario que se está editando
 
-**Propósito	**  Eliminar un campo del formulario que se está editando
+**Propósito**  Eliminar un campo del formulario que se está editando
 
-**Resumen	**  Permite eliminar un campo del formulario que se está editando. Cada campo se traduce en un componente de HTML que se muestra al usuario en el FrontEnd
+**Resumen**  Permite eliminar un campo del formulario que se está editando. Cada campo se traduce en un componente de HTML que se muestra al usuario en el FrontEnd
 
  | Paso                                                                                                                                                               | Acción del Actor                                                       | Paso | Respuesta del Sistema                                     | 
  | ----                                                                                                                                                               | -----------------                                                       | ---- | ---------------------                                     | 

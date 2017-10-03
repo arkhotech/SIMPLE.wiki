@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU064 - OBTENER ACCIONES
 
-**Caso de Uso	**  Obtener Acciones CU064
+**Caso de Uso**  Obtener Acciones CU064
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -25,7 +25,7 @@
 
 **Post-condición**  Se obtienen las acciones asociadas al proceso
 
-**Propósito	**  Obtener las acciones asociadas al proceso
+**Propósito**  Obtener las acciones asociadas al proceso
 
-**Resumen	**  Permite obtener las acciones asociadas al proceso que se está editando
+**Resumen**  Permite obtener las acciones asociadas al proceso que se está editando
 

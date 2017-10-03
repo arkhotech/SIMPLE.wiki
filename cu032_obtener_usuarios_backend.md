@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU032 - OBTENER USUARIOS BACKEND
 
-**Caso de Uso	**  Obtener Usuarios BackEnd CU032
+**Caso de Uso**  Obtener Usuarios BackEnd CU032
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -28,7 +28,7 @@
 
 **Post-condición**  Se muestran los usuarios que pueden configurar el sitio
 
-**Propósito	**  Mostrar los usuarios que pueden configurar el sitio
+**Propósito**  Mostrar los usuarios que pueden configurar el sitio
 
-**Resumen	**  Muestra los usuarios que pueden configurar el sitio
+**Resumen**  Muestra los usuarios que pueden configurar el sitio
 

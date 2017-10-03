@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU092 - MODIFICAR CONTRASEÑA DE USUARIO
 
-**Caso de Uso	**  Modificar Contraseña de Usuario CU092
+**Caso de Uso**  Modificar Contraseña de Usuario CU092
 
-**Actores	**  Usuario FrontEnd
+**Actores**  Usuario FrontEnd
 
 **Referencias**  
 
@@ -22,7 +22,7 @@
 
 **Post-condición**  Se modifica la contraseña del usuario del módulo FrontEnd de SIMPLE
 
-**Propósito	**  Modificar la contraseña del usuario del módulo FrontEnd de SIMPLE
+**Propósito**  Modificar la contraseña del usuario del módulo FrontEnd de SIMPLE
 
-**Resumen	**  Se modifica la contraseña del usuario del módulo FrontEnd de SIMPLE
+**Resumen**  Se modifica la contraseña del usuario del módulo FrontEnd de SIMPLE
 

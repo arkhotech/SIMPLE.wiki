@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU003 - OBTENER CUENTAS
 
-**Caso de Uso	**  Obtener Cuentas CU003
+**Caso de Uso**  Obtener Cuentas CU003
 
-**Actores	**  Usuario Manager
+**Actores**  Usuario Manager
 
 **Referencias**  
 
@@ -16,7 +16,7 @@
 
 **Post-condición**  Se muestran las cuentas existentes
 
-**Propósito	**  Conocer las cuentas existentes
+**Propósito**  Conocer las cuentas existentes
 
-**Resumen	**  Se muestran las cuentas existentes
+**Resumen**  Se muestran las cuentas existentes
 

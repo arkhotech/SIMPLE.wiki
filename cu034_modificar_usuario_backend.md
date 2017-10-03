@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU034 - MODIFICAR USUARIO BACKEND
 
-**Caso de Uso	**  Modificar Usuario BackEnd CU034
+**Caso de Uso**  Modificar Usuario BackEnd CU034
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -45,9 +45,9 @@
 
 **Post-condición**  Se modifica un usuario que puede configurar el sitio
 
-**Propósito	**  Modificar un usuario que puede configurar el sitio
+**Propósito**  Modificar un usuario que puede configurar el sitio
 
-**Resumen	**  Se modifica un usuario y que puede configurar el sitio
+**Resumen**  Se modifica un usuario y que puede configurar el sitio
 
  | Paso                                                                                                                                                                                                        | Acción del Actor                                                  | Paso | Respuesta del Sistema                                                                                    | 
  | ----                                                                                                                                                                                                        | -----------------                                                  | ---- | ---------------------                                                                                    | 

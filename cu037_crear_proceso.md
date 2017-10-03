@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU037 - CREAR PROCESO
 
-**Caso de Uso	**  Crear Proceso CU037
+**Caso de Uso**  Crear Proceso CU037
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -40,7 +40,7 @@
 
 **Post-condición**  Se crea un nuevo proceso
 
-**Propósito	**  Crear un proceso
+**Propósito**  Crear un proceso
 
-**Resumen	**  Se crea un proceso para la cuenta actual
+**Resumen**  Se crea un proceso para la cuenta actual
 

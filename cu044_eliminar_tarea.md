@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU044 - ELIMINAR TAREA
 
-**Caso de Uso	**  Eliminar Tarea CU044
+**Caso de Uso**  Eliminar Tarea CU044
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -28,9 +28,9 @@
 
 **Post-condición**  Se elimina una tarea en el modelo del proceso
 
-**Propósito	**  Eliminar una tarea en el modelo del proceso
+**Propósito**  Eliminar una tarea en el modelo del proceso
 
-**Resumen	**  Permite eliminar una tarea en el modelo del proceso
+**Resumen**  Permite eliminar una tarea en el modelo del proceso
 
  | Paso                      | Acción del Actor               | Paso | Respuesta del Sistema  |                                                                                                                                                   
  | ----                      | -----------------               | ---- | ------------------------                                                                                                                                                   

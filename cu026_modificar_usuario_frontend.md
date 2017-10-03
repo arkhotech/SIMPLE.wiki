@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU026 - MODIFICAR USUARIO FRONTEND
 
-**Caso de Uso	**  Modificar Usuario FrontEnd CU026
+**Caso de Uso**  Modificar Usuario FrontEnd CU026
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -37,9 +37,9 @@
 
 **Post-condición**  Se modifican los datos de un usuario
 
-**Propósito	**  Modificar los datos de un usuario
+**Propósito**  Modificar los datos de un usuario
 
-**Resumen	**  Se modifican los datos de un usuario
+**Resumen**  Se modifican los datos de un usuario
 
  | Paso                                                                                                                                                                                                                                                                                                      | Acción del Actor                                              | Paso | Respuesta del Sistema                                                                                                                                                                                    | 
  | ----                                                                                                                                                                                                                                                                                                      | -----------------                                              | ---- | ---------------------                                                                                                                                                                                    | 

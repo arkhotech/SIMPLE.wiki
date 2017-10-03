@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU004 - CREAR CUENTA
 
-**Caso de Uso	**  Crear Cuenta CU004
+**Caso de Uso**  Crear Cuenta CU004
 
-**Actores	**  Usuario Manager
+**Actores**  Usuario Manager
 
 **Referencias**  
 
@@ -33,9 +33,9 @@
 
 **Post-condición**  Se crea una cuenta
 
-**Propósito	**  Crear una cuenta
+**Propósito**  Crear una cuenta
 
-**Resumen	**  Se crea una cuenta
+**Resumen**  Se crea una cuenta
 
  | Paso                      | Acción del Actor                                                                     | Paso | Respuesta del Sistema  |                                                                                                
  | ----                      | -----------------                                                                     | ---- | ------------------------                                                                                                

@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU074 - ELIMINAR AGENDA
 
-**Caso de Uso	**  Eliminar Agenda CU074
+**Caso de Uso**  Eliminar Agenda CU074
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -30,7 +30,7 @@
 
 **Post-condición**  Se elimina una agenda de la cuenta
 
-**Propósito	**  Eliminar una agenda de la cuenta
+**Propósito**  Eliminar una agenda de la cuenta
 
-**Resumen	**  Permite eliminar una agenda de la cuenta
+**Resumen**  Permite eliminar una agenda de la cuenta
 

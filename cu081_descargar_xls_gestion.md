@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU081 - DESCARGAR EXCEL REPORTE DE GESTION
 
-**Caso de Uso	**   Descargar Excel Reporte de Gestión CU081
+**Caso de Uso**   Descargar Excel Reporte de Gestión CU081
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -30,7 +30,7 @@
 
 **Post-condición**  Se descarga en formato Excel un reporte de la Cuenta
 
-**Propósito	**  Descargar en formato Excel un reporte de la Cuenta
+**Propósito**  Descargar en formato Excel un reporte de la Cuenta
 
-**Resumen	**  Permite descargar en formato Excel un reporte de la Cuenta
+**Resumen**  Permite descargar en formato Excel un reporte de la Cuenta
 

@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU052 - IMPORTAR FORMULARIO
 
-**Caso de Uso	**  Importar Documento CU052
+**Caso de Uso**  Importar Documento CU052
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -28,7 +28,7 @@
 
 **Post-condición**  Se agrega un formulario al  proceso
 
-**Propósito	**  Agregar un formulario al proceso previamente guardado en un archivo
+**Propósito**  Agregar un formulario al proceso previamente guardado en un archivo
 
-**Resumen	**  Permite agregar un formulario, junto con sus campos, al proceso a través de un archivo que tiene contiene los datos necesarios
+**Resumen**  Permite agregar un formulario, junto con sus campos, al proceso a través de un archivo que tiene contiene los datos necesarios
 

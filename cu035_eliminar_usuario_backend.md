@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU035 - ELIMINAR USUARIO BACKEND
 
-**Caso de Uso	**  Eliminar Usuario BackEnd CU035
+**Caso de Uso**  Eliminar Usuario BackEnd CU035
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -26,7 +26,7 @@
 
 **Post-condición**  Se elimina un usuario que puede configurar el sitio
 
-**Propósito	**  Eliminar un usuario que puede configurar el sitio
+**Propósito**  Eliminar un usuario que puede configurar el sitio
 
-**Resumen	**  Se elimina un usuario y que puede configurar el sitio
+**Resumen**  Se elimina un usuario y que puede configurar el sitio
 

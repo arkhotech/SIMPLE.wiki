@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU083 - REALIZAR SEGUIMIENTO
 
-**Caso de Uso	**  Realizar Seguimiento CU083
+**Caso de Uso**  Realizar Seguimiento CU083
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -34,7 +34,7 @@
 
 **Post-condición**  Se hace seguimiento de los Trámites realizados por el usuario final
 
-**Propósito	**  Hacer seguimiento de los Trámites realizados por el usuario final
+**Propósito**  Hacer seguimiento de los Trámites realizados por el usuario final
 
-**Resumen	**  Permite realizar el seguimiento de los Trámites registrando su Etapa actual, el responsable, fecha de asignación, entre otros
+**Resumen**  Permite realizar el seguimiento de los Trámites registrando su Etapa actual, el responsable, fecha de asignación, entre otros
 

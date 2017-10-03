@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU075 - REALIZAR AUDITORIA
 
-**Caso de Uso	**  Realizar Auditoria CU075
+**Caso de Uso**  Realizar Auditoria CU075
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -37,9 +37,9 @@
 
 **Post-condición**  Se obtienen las acciones auditadas de un proceso
 
-**Propósito	**  Obtener las acciones auditadas de un proceso
+**Propósito**  Obtener las acciones auditadas de un proceso
 
-**Resumen	**  Permite realizar auditoria a los cambios realizados a los procesos de la cuenta
+**Resumen**  Permite realizar auditoria a los cambios realizados a los procesos de la cuenta
 
  | Paso | Acción del Actor                                                                 | Paso | Respuesta del Sistema  |                                                                                                              
  | ---- | -----------------                                                                 | ---- | ------------------------                                                                                                              

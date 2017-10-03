@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU076 - OBTENER REPORTES DE GESTION
 
-**Caso de Uso	**  Obtener Reportes de Gestión CU076
+**Caso de Uso**  Obtener Reportes de Gestión CU076
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -35,7 +35,7 @@
 
 **Post-condición**  Se obtienen los reportes que tiene el proceso
 
-**Propósito	**  Obtener los reportes que tiene el proceso
+**Propósito**  Obtener los reportes que tiene el proceso
 
-**Resumen	**  Permite obtener los reportes que tiene el proceso
+**Resumen**  Permite obtener los reportes que tiene el proceso
 

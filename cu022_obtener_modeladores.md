@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU022 - OBTENER MODELADORES
 
-**Caso de Uso	**  Obtener Modeladores CU022
+**Caso de Uso**  Obtener Modeladores CU022
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -30,7 +30,7 @@
 
 **Post-condición**  Mostrar los modeladores disponibles
 
-**Propósito	**  Obtener los modeladores que se pueden usar
+**Propósito**  Obtener los modeladores que se pueden usar
 
-**Resumen	**  Se muestran los modeladores se pueden usar
+**Resumen**  Se muestran los modeladores se pueden usar
 

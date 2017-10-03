@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU066 - MODIFICAR ACCION
 
-**Caso de Uso	**  Modificar Acción CU066
+**Caso de Uso**  Modificar Acción CU066
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -30,7 +30,7 @@
 
 **Post-condición**  Se modifican los datos de una acción del proceso
 
-**Propósito	**  Modificar los datos de una acción  del proceso
+**Propósito**  Modificar los datos de una acción  del proceso
 
-**Resumen	**  Permite modificar los datos de una acción del proceso
+**Resumen**  Permite modificar los datos de una acción del proceso
 

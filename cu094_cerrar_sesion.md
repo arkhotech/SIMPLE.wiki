@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU094 - CERRAR SESION
 
-**Caso de Uso	**  Cerrar Sesión CU094
+**Caso de Uso**  Cerrar Sesión CU094
 
-**Actores	**  Usuario FrontEnd
+**Actores**  Usuario FrontEnd
 
 **Referencias**  
 
@@ -21,7 +21,7 @@
 
 **Post-condición**  Se elimina el ID de usuario de la sesión
 
-**Propósito	**  Eliminar la sesión del usuario
+**Propósito**  Eliminar la sesión del usuario
 
-**Resumen	**  El usuario cierra sesión
+**Resumen**  El usuario cierra sesión
 

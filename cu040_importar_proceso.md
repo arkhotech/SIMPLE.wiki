@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU040 - IMPORTAR PROCESO
 
-**Caso de Uso	**  Importar Proceso CU040
+**Caso de Uso**  Importar Proceso CU040
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -36,7 +36,7 @@
 
 **Post-condición**  Se agrega un proceso a la cuenta que se está configurando
 
-**Propósito	**  Agregar un proceso a la cuenta que se está configurando
+**Propósito**  Agregar un proceso a la cuenta que se está configurando
 
-**Resumen	**  Permite agregar un proceso completo a la cuenta, con sus documentos, formularios, acciones, tareas y conexiones, a través de un archivo que tiene contiene los datos
+**Resumen**  Permite agregar un proceso completo a la cuenta, con sus documentos, formularios, acciones, tareas y conexiones, a través de un archivo que tiene contiene los datos
 

@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU078 - MODIFICAR REPORTE DE GESTION
 
-**Caso de Uso	**  Modificar Reporte de Gestión CU078
+**Caso de Uso**  Modificar Reporte de Gestión CU078
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -30,7 +30,7 @@
 
 **Post-condición**  Se modifican los datos de un reporte del proceso
 
-**Propósito	**  Modificar los datos de un reporte del proceso
+**Propósito**  Modificar los datos de un reporte del proceso
 
-**Resumen	**  Permite modificar los datos de un reporte del proceso
+**Resumen**  Permite modificar los datos de un reporte del proceso
 

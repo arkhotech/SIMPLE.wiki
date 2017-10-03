@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU024 - OBTENER USUARIOS FRONTEND
 
-**Caso de Uso	**  Obtener Usuarios FrontEnd CU024
+**Caso de Uso**  Obtener Usuarios FrontEnd CU024
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -30,7 +30,7 @@
 
 **Post-condición**  Se muestran los usuarios que pueden acceder al sitio
 
-**Propósito	**  Mostrar los usuarios que pueden acceder al sitio
+**Propósito**  Mostrar los usuarios que pueden acceder al sitio
 
-**Resumen	**  Muestra los usuarios que pueden acceder al sitio
+**Resumen**  Muestra los usuarios que pueden acceder al sitio
 

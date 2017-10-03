@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU069 - EXPORTAR ACCION
 
-**Caso de Uso	**  Exportar Acción CU069
+**Caso de Uso**  Exportar Acción CU069
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -28,7 +28,7 @@
 
 **Post-condición**  Se exporta la acción seleccionada del proceso
 
-**Propósito	**  Exporta la acción seleccionada del proceso
+**Propósito**  Exporta la acción seleccionada del proceso
 
-**Resumen	**  Permite exportar en un archivo la acción seleccionada del proceso
+**Resumen**  Permite exportar en un archivo la acción seleccionada del proceso
 

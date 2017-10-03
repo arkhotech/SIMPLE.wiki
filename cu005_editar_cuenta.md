@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU005 - EDITAR CUENTA
 
-**Caso de Uso	**  Editar Cuenta CU005
+**Caso de Uso**  Editar Cuenta CU005
 
-**Actores	**  Usuario Manager
+**Actores**  Usuario Manager
 
 **Referencias**  
 
@@ -24,9 +24,9 @@
 
 **Post-condición**  Se modifican los datos de una cuenta
 
-**Propósito	**  Modificar los datos de una cuenta
+**Propósito**  Modificar los datos de una cuenta
 
-**Resumen	**  Modificar los datos de una cuenta
+**Resumen**  Modificar los datos de una cuenta
 
  | Paso                      | Acción del Actor                                                                     | Paso | Respuesta del Sistema  |                                                                                                             
  | ----                      | -----------------                                                                     | ---- | ------------------------                                                                                                             
