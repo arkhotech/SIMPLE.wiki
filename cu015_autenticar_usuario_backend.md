@@ -4,9 +4,9 @@
 ---
     CASO DE USO CU015 - AUTENTICAR USUARIO BACKEND
 
-**Caso de Uso	**  Autenticar Usuario BackEnd CU015
+**Caso de Uso**  Autenticar Usuario BackEnd CU015
 
-**Actores	**  Usuario BackEnd
+**Actores**  Usuario BackEnd
 
 **Referencias**  
 
@@ -19,7 +19,7 @@
 *  Dependiendo de el o los roles que tenga el usuario autenticado, se le mostrarán los items del menús superior, tal como se indica en el siguiente recuadro:
 
  | ::: ^^  Menú Superior  ^^^^^^                           |              
- | ------------------------------                           |              
+ |------------------------------                           |              
  | :::                                                      |               | Agenda | Modelador de Proceso | Seguimiento | Gestión | Auditoria | API | Configuración | 
  | Roles  |super|  X  |  X  |  X  |  X  |  X  |  X  |  X  |
  | :::                                                      | modelamiento  |        | X                    |             |          |           |     |                | 
