@@ -3,6 +3,7 @@
 [ir al inicio](Home)
 ---
 
+# Acción
 ### General Info
 |Caption|accion|
 |---|---|
@@ -22,13 +23,25 @@
 |extra|Text|NO|NO|NO|Guarda los datos ingresados en el formulario, independiente del tipo de acción escogida|
 |FK|proceso_id|Int(10)|YES|NO|NO|Identificador del proceso al cual pertenece la acción|
 
-
+### Keys
 |Key Type|Constraint Name|Attributes|
+|---|---|---|
 |PK|PK_accion|id|
+
+### Indexes
 |Index Name|Attributes|Unique|Descending|Clustered|
-|fk_trigger_proceso1|proceso_id|NO|
+|---|---|---|---|---|
+|fk_trigger_proceso1|proceso_id|NO|||
+
+### Comments
 |Almacena las acciones que puede realizar un Proceso en algun Evento|
+|--|
+
+# Acontecimiento
+### General info
 |Caption|acontecimiento|
+|---|---|
+
 |Table Type|InnoDB|
 |Character Set|latin1|
 |Row Format|Default|
