@@ -61,3 +61,26 @@
 
 **Resumen**  El actor ingresa su usuario y contraseña para autenticarse
 
+<table class="inline">
+	<thead>
+	<tr class="row0">
+		<th class="col0 leftalign">Paso  </th><th class="col1 leftalign">Acción del Actor  </th><th class="col2 leftalign">Paso  </th><th class="col3 leftalign">Respuesta del Sistema  </th>
+	</tr>
+	</thead>
+	<tbody><tr class="row1">
+		<td class="col0 rightalign">  1.</td><td class="col1">Ingresa a SIMPLE BackEnd</td><td class="col2 rightalign">  2.</td><td class="col3">Despliega la página de autenticación</td>
+	</tr>
+	<tr class="row2">
+		<td class="col0 rightalign">  3.</td><td class="col1">Ingresa su correo, contraseña y presiona el botón “Ingresar”</td><td class="col2 rightalign">  4.</td><td class="col3">Si la autenticación resulta exitosa, se guarda el ID del usuario en sesión y redirecciona a la página de inicio mostrando el menú que le corresponda según rol(es)</td>
+	</tr>
+	<tr class="row3">
+		<th class="col0 leftalign" colspan="4">Cursos alternativos  </th>
+	</tr>
+	<tr class="row4">
+		<td class="col0 rightalign">  3.1</td><td class="col1">No se ingresa usuario y/o contraseña</td><td class="col2 rightalign">  4.1</td><td class="col3">Despliega un mensaje explicativo</td>
+	</tr>
+	<tr class="row5">
+		<td class="col0 rightalign">  3.2</td><td class="col1">La contraseña o el usuario son incorrectos</td><td class="col2 rightalign">  4.2</td><td class="col3">Despliega un mensaje explicativo</td>
+	</tr>
+</tbody></table>
+
