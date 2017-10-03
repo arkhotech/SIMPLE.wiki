@@ -11,7 +11,7 @@
 
 [CU016 - Cerrar Sesión Usuario BackEnd](cu016_cerrar_sesion_usuario_backend)
 
-[CU017 - Restablecer Contraseña BackEnd](cu017_recuperar_contraseña_backend)
+[CU017 - Restablecer Contraseña BackEnd](cu017_recuperar_contrasena_backend)
 
 [CU018 - Configurar Sitio](cu018_configurar_sitio)
 
