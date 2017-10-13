@@ -1,9 +1,5 @@
----
-# Funcionalidades de Integración de SIMPLE
-[ir al inicio](Home)
----
+##  Casos de Uso Integración SIMPLE - BackEnd
 
-    Documentación Integración SIMPLE
-* [MANAGER](manager)
+----
 
-* [BACKEND](backend)
+[CU01 - Consumo web services externos](cu01)
