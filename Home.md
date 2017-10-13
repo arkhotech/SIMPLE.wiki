@@ -8,7 +8,7 @@
 
 * [BACKEND](backend)
 
-* [INTEGRACIÓN](Integración)
+* [INTEGRACIÓN](integracion)
 
 * [FRONTEND](frontend)
 
