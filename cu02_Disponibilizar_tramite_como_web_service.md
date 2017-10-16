@@ -31,13 +31,13 @@
 **Flujo alternativo**
 <table class="inline">
 	<tr class="row1">
-		<td class="col0 rightalign">  4</td><td class="col1">Se presenta algún problema en la validación de la configuración. El Modelador:</td>
+		<td class="col0 rightalign">  3</td><td class="col1">Se presenta algún problema en la validación de la configuración. El Modelador:</td>
 	</tr>
 	<tr class="row1">
-		<td class="col0 rightalign">  4.1</td><td class="col1">Edita la configuración</td>
+		<td class="col0 rightalign">  3.1</td><td class="col1">Edita la configuración</td>
 	</tr>
 	<tr class="row1">
-		<td class="col0 rightalign">  4.2</td><td class="col1">Expone el trámite</td>
+		<td class="col0 rightalign">  3.2</td><td class="col1">Expone el trámite</td>
 	</tr>
 </table>
 
