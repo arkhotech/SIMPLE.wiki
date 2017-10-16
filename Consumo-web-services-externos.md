@@ -1,0 +1,1 @@
+Descripción: El Modelador debe configurar su proceso para comunicarse con web services externos, para esto, dependiendo del tipo de servicio, configura el cliente SOAP o REST y la seguridad asociada, para luego ejecutar el proceso y consumir el servicio 
