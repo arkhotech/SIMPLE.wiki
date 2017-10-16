@@ -2,7 +2,7 @@
 
 ----
 
-[CU01 - Consumo web services externos](Consumo web services externos)
+[CU01 - Consumo web services externos](cu01)
 
 [CU02 - Disponibilizar trámite como web service](cu02)
 
