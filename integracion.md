@@ -10,4 +10,4 @@
 
 [Casos de Uso](integracion_casos_de_uso)
 
-[API REST](api_rest)
+[Protocolo de Comunicación](files/integracion/ProtocoloComunicacion.pdf "Protocolo de comunicación")
